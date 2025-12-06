@@ -1,0 +1,215 @@
+{"id": 1, "category": "educacion", "question": "How can I apply for financial aid to access university?"}
+{"id": 2, "category": "educacion", "question": "What requirements are usually needed to obtain a public scholarship for higher education?"}
+{"id": 3, "category": "educacion", "question": "How is the total cost of studying a university degree typically calculated?"}
+{"id": 4, "category": "educacion", "question": "What steps must I take to have a foreign academic degree officially recognized?"}
+{"id": 5, "category": "educacion", "question": "How can I validate courses taken at another educational institution?"}
+{"id": 6, "category": "educacion", "question": "What options exist to finance postgraduate studies without a scholarship?"}
+{"id": 7, "category": "educacion", "question": "What documentation is required to enroll in public higher education?"}
+{"id": 8, "category": "educacion", "question": "How can I access a vocational or professional training program?"}
+{"id": 9, "category": "educacion", "question": "What steps must I follow to transfer to another university without losing credits?"}
+{"id": 10, "category": "educacion", "question": "How can I apply for access to public adult education programs?"}
+{"id": 11, "category": "identidad", "question": "How can I obtain an identity document for the first time?"}
+{"id": 12, "category": "identidad", "question": "What should I do to renew an expired identity document?"}
+{"id": 13, "category": "identidad", "question": "How can I obtain a certified copy of a birth record?"}
+{"id": 14, "category": "identidad", "question": "How can I legally register a change of name?"}
+{"id": 15, "category": "identidad", "question": "What steps must be followed to register a civil union?"}
+{"id": 16, "category": "identidad", "question": "How do I register a newborn and obtain their legal documents?"}
+{"id": 17, "category": "identidad", "question": "What requirements must be met to apply for a passport for the first time?"}
+{"id": 18, "category": "identidad", "question": "How can I obtain an official certificate of residence?"}
+{"id": 19, "category": "identidad", "question": "What should I do if there is an error in my civil record?"}
+{"id": 20, "category": "identidad", "question": "How can I apply for an identification card for a minor?"}
+{"id": 21, "category": "migracion", "question": "How can I apply for a residence permit for study purposes?"}
+{"id": 22, "category": "migracion", "question": "What steps must be followed to obtain a work-based residence permit?"}
+{"id": 23, "category": "migracion", "question": "What documents are necessary to renew a temporary residence permit?"}
+{"id": 24, "category": "migracion", "question": "How can I apply for asylum or international protection?"}
+{"id": 25, "category": "migracion", "question": "What conditions allow eligibility for citizenship after long-term residence?"}
+{"id": 26, "category": "migracion", "question": "How can a person regularize their situation after overstaying their permitted stay?"}
+{"id": 27, "category": "migracion", "question": "What basic rights does a foreign resident with legal status have?"}
+{"id": 28, "category": "migracion", "question": "How can I apply for a work permit tied to a specific employer?"}
+{"id": 29, "category": "migracion", "question": "What steps must I follow to obtain a long-term visa?"}
+{"id": 30, "category": "laboral", "question": "How can I request medical leave due to illness?"}
+{"id": 31, "category": "laboral", "question": "What rights does a worker have during the probation period?"}
+{"id": 32, "category": "laboral", "question": "How is compensation calculated for an unjustified dismissal?"}
+{"id": 33, "category": "laboral", "question": "What steps should I follow to report unpaid wages?"}
+{"id": 34, "category": "laboral", "question": "What legal limits exist for overtime hours?"}
+{"id": 35, "category": "laboral", "question": "How can I access leave to care for a dependent family member?"}
+{"id": 36, "category": "laboral", "question": "How can I apply for maternity or paternity leave?"}
+{"id": 37, "category": "prestaciones", "question": "How can I apply for unemployment benefits?"}
+{"id": 38, "category": "prestaciones", "question": "What requirements allow access to extended unemployment support?"}
+{"id": 39, "category": "prestaciones", "question": "How can I apply for a contributory pension upon reaching the established retirement age?"}
+{"id": 40, "category": "prestaciones", "question": "What criteria allow eligibility for permanent disability pension?"}
+{"id": 41, "category": "prestaciones", "question": "How can I find out how many years of contributions I have accumulated?"}
+{"id": 42, "category": "prestaciones", "question": "What steps must be followed to apply for a survivor’s pension?"}
+{"id": 43, "category": "prestaciones", "question": "How can I request a benefit for a workplace injury?"}
+{"id": 44, "category": "prestaciones", "question": "What should I do if a benefit application is denied?"}
+{"id": 45, "category": "prestaciones", "question": "How are social benefits adjusted each year according to cost-of-living changes?"}
+{"id": 46, "category": "prestaciones", "question": "What support is available for individuals with a recognized disability?"}
+{"id": 47, "category": "sanidad", "question": "How can I obtain access to the public healthcare system?"}
+{"id": 48, "category": "sanidad", "question": "How can I choose or change my primary care physician?"}
+{"id": 49, "category": "sanidad", "question": "What steps must I follow to request a second medical opinion?"}
+{"id": 50, "category": "sanidad", "question": "How can I obtain healthcare coverage for a dependent minor?"}
+{"id": 51, "category": "sanidad", "question": "What options exist for accessing public mental health services?"}
+{"id": 52, "category": "sanidad", "question": "How can I access subsidized chronic treatments?"}
+{"id": 53, "category": "sanidad", "question": "What rights does a patient have when accessing their medical records?"}
+{"id": 54, "category": "sanidad", "question": "How do waiting lists for non-urgent surgery generally work?"}
+{"id": 55, "category": "sanidad", "question": "How can I request an individual healthcare identification card?"}
+{"id": 56, "category": "vivienda", "question": "How can I apply for public assistance for rental housing?"}
+{"id": 57, "category": "vivienda", "question": "What requirements must be met to access social housing?"}
+{"id": 58, "category": "vivienda", "question": "How do I register a rental contract so that it has legal validity?"}
+{"id": 59, "category": "vivienda", "question": "What rights does a tenant have when a landlord wants to increase the rent?"}
+{"id": 60, "category": "vivienda", "question": "What obligations does a landlord have regarding essential repairs?"}
+{"id": 61, "category": "vivienda", "question": "How can I report a dwelling that is not in habitable condition?"}
+{"id": 62, "category": "vivienda", "question": "What steps must be followed to register a newly purchased property?"}
+{"id": 63, "category": "vivienda", "question": "How do I proceed to inherit a property?"}
+{"id": 64, "category": "vivienda", "question": "What steps are required to apply for a basic mortgage?"}
+{"id": 65, "category": "vivienda", "question": "What guarantees are typically required before signing a rental agreement?"}
+{"id": 66, "category": "fiscalidad", "question": "How do I declare the purchase or sale of a property?"}
+{"id": 67, "category": "fiscalidad", "question": "What taxes apply to inheritances and donations?"}
+{"id": 68, "category": "fiscalidad", "question": "How can I request a refund for overpaid taxes?"}
+{"id": 69, "category": "fiscalidad", "question": "What penalties apply for filing taxes late?"}
+{"id": 70, "category": "empresa", "question": "How can I legally create a small business?"}
+{"id": 71, "category": "empresa", "question": "What steps must I follow to register a commercial activity?"}
+{"id": 72, "category": "empresa", "question": "What licenses are required to open an establishment to the public?"}
+{"id": 73, "category": "empresa", "question": "How does basic corporate taxation work?"}
+{"id": 74, "category": "empresa", "question": "What documents are needed to hire staff for the first time?"}
+{"id": 75, "category": "empresa", "question": "How can I register a trademark for a product or service?"}
+{"id": 76, "category": "empresa", "question": "What data protection obligations must a business comply with?"}
+{"id": 77, "category": "empresa", "question": "How can I apply for public funding to start a business?"}
+{"id": 78, "category": "empresa", "question": "What procedures must be followed to close a business?"}
+{"id": 79, "category": "empresa", "question": "How can I report unfair commercial practices?"}
+{"id": 80, "category": "transporte", "question": "What steps must I follow to obtain a driver’s license?"}
+{"id": 81, "category": "transporte", "question": "How can I register a newly acquired vehicle?"}
+{"id": 82, "category": "transporte", "question": "What documents are required to import a vehicle?"}
+{"id": 83, "category": "transporte", "question": "How can I dispute an incorrect public transport charge?"}
+{"id": 84, "category": "transporte", "question": "What rules apply to personal mobility vehicles?"}
+{"id": 85, "category": "transporte", "question": "How can I apply for a special license to operate professional vehicles?"}
+{"id": 86, "category": "transporte", "question": "What steps must be followed to transfer ownership of a used vehicle?"}
+{"id": 87, "category": "transporte", "question": "How can I contest an unjustified traffic violation?"}
+{"id": 88, "category": "transporte", "question": "What conditions apply to transporting pets on public transportation?"}
+{"id": 89, "category": "transporte", "question": "How can I obtain a technical inspection certificate for a vehicle?"}
+{"id": 90, "category": "consumo", "question": "How can I file a complaint about a defective product?"}
+{"id": 91, "category": "consumo", "question": "What rights do I have when making an online purchase?"}
+{"id": 92, "category": "consumo", "question": "How can I request a refund when a service is not properly delivered?"}
+{"id": 93, "category": "consumo", "question": "How can I report misleading advertising?"}
+{"id": 94, "category": "consumo", "question": "What documentation may be required to return a product without a receipt?"}
+{"id": 95, "category": "consumo", "question": "How can I verify whether a financial service complies with transparency regulations?"}
+{"id": 96, "category": "consumo", "question": "What should I do if I encounter unauthorized bank charges?"}
+{"id": 97, "category": "consumo", "question": "How can I make a claim for a trip cancellation without prior notice?"}
+{"id": 98, "category": "familia", "question": "What steps are required to legally adopt a minor?"}
+{"id": 99, "category": "familia", "question": "How can I obtain joint custody of a child?"}
+{"id": 100, "category": "familia", "question": "What legal obligations exist regarding child support payments?"}
+{"id": 101, "category": "familia", "question": "How can I report domestic or family violence?"}
+{"id": 102, "category": "familia", "question": "How can I register a marriage that took place abroad?"}
+{"id": 103, "category": "familia", "question": "What steps must be followed to request guardianship of a dependent adult?"}
+{"id": 104, "category": "familia", "question": "What rights does an elderly person have when under family care?"}
+{"id": 105, "category": "familia", "question": "How can I request authorization to travel with a minor?"}
+{"id": 106, "category": "justicia", "question": "How can I obtain a criminal record certificate?"}
+{"id": 107, "category": "justicia", "question": "How can I file a complaint at a police station or court?"}
+{"id": 108, "category": "justicia", "question": "What steps must be followed to initiate a civil lawsuit?"}
+{"id": 109, "category": "justicia", "question": "How can I apply for free legal aid?"}
+{"id": 110, "category": "justicia", "question": "What should I do if I receive a court summons?"}
+{"id": 111, "category": "justicia", "question": "How can I appeal an unfavorable court decision?"}
+{"id": 112, "category": "justicia", "question": "What rights does a victim have during criminal proceedings?"}
+{"id": 113, "category": "justicia", "question": "How can I request urgent protective measures?"}
+{"id": 114, "category": "justicia", "question": "How can I authenticate or legalize a public document?"}
+{"id": 115, "category": "justicia", "question": "How can I access my own judicial records?"}
+{"id": 116, "category": "economia", "question": "How can I open a basic bank account?"}
+{"id": 117, "category": "economia", "question": "What requirements must be met to apply for a personal loan?"}
+{"id": 118, "category": "economia", "question": "How can I dispute improper bank fees?"}
+{"id": 119, "category": "economia", "question": "What steps must be followed to invest in a regulated manner?"}
+{"id": 120, "category": "economia", "question": "How can I apply for a social microcredit?"}
+{"id": 121, "category": "economia", "question": "What protections exist for individuals facing excessive debt?"}
+{"id": 122, "category": "economia", "question": "What requirements apply to opening a joint bank account?"}
+{"id": 123, "category": "economia", "question": "What obligations apply to undeclared income?"}
+{"id": 124, "category": "economia", "question": "How can I obtain a financial credit report?"}
+{"id": 125, "category": "economia", "question": "What steps must be followed to repay a debt early?"}
+{"id": 126, "category": "medioambiente", "question": "How can I apply for permits to carry out activities in protected natural areas?"}
+{"id": 127, "category": "medioambiente", "question": "How can I report an environmental pollution incident?"}
+{"id": 128, "category": "medioambiente", "question": "How can I register a domestic renewable energy installation?"}
+{"id": 129, "category": "medioambiente", "question": "What regulations apply to the management of hazardous waste?"}
+{"id": 130, "category": "medioambiente", "question": "How can I access subsidies for improving home energy efficiency?"}
+{"id": 131, "category": "medioambiente", "question": "How can I report animal abuse occurring in public spaces?"}
+{"id": 132, "category": "medioambiente", "question": "How can I legally protect agricultural land?"}
+{"id": 133, "category": "medioambiente", "question": "How can I request authorization to cut down trees on private property?"}
+{"id": 134, "category": "medioambiente", "question": "What rules apply to water usage during restriction periods?"}
+{"id": 135, "category": "medioambiente", "question": "How can I obtain ecological certification for a product?"}
+{"id": 136, "category": "tecnologia", "question": "How can I report a cyberattack involving personal data?"}
+{"id": 137, "category": "tecnologia", "question": "What steps must I follow to request deletion of my personal data from a company?"}
+{"id": 138, "category": "tecnologia", "question": "How can I request access to the personal data a company holds about me?"}
+{"id": 139, "category": "tecnologia", "question": "What regulations govern the use of private surveillance cameras?"}
+{"id": 140, "category": "tecnologia", "question": "How can I report identity theft online?"}
+{"id": 141, "category": "tecnologia", "question": "How can I register a technological patent?"}
+{"id": 142, "category": "tecnologia", "question": "How can I verify whether a digital service provider complies with data protection standards?"}
+{"id": 143, "category": "tecnologia", "question": "What limitations apply to the use of biometric data?"}
+{"id": 144, "category": "tecnologia", "question": "How can I report an online fraud case?"}
+{"id": 145, "category": "tecnologia", "question": "What responsibilities does a company have when handling sensitive data?"}
+{"id": 146, "category": "cultura", "question": "How can I request access to specialized public libraries?"}
+{"id": 147, "category": "cultura", "question": "What requirements must be met to organize a cultural event open to the public?"}
+{"id": 148, "category": "cultura", "question": "How can I apply for grants for artistic projects?"}
+{"id": 149, "category": "cultura", "question": "How can I register the copyright of a creative work?"}
+{"id": 150, "category": "cultura", "question": "What steps must be followed to exhibit a work in a public space?"}
+{"id": 151, "category": "cultura", "question": "What obligations exist when publicly screening audiovisual content?"}
+{"id": 152, "category": "cultura", "question": "How can I request permits to film in public spaces?"}
+{"id": 153, "category": "cultura", "question": "How can I access official historical archives?"}
+{"id": 154, "category": "cultura", "question": "What public support exists for community cultural activities?"}
+{"id": 155, "category": "cultura", "question": "How can I enroll in publicly subsidized arts courses?"}
+{"id": 156, "category": "agricultura", "question": "What assistance is available for small-scale farmers?"}
+{"id": 157, "category": "agricultura", "question": "What steps must be followed to register an agricultural holding?"}
+{"id": 158, "category": "agricultura", "question": "What regulations govern the use of authorized pesticides?"}
+{"id": 159, "category": "agricultura", "question": "How can I apply for subsidies to purchase agricultural machinery?"}
+{"id": 160, "category": "agricultura", "question": "How can I legally protect crops from external damage?"}
+{"id": 161, "category": "agricultura", "question": "What requirements apply to the direct sale of agricultural products?"}
+{"id": 162, "category": "agricultura", "question": "How can I register livestock for sanitary purposes?"}
+{"id": 163, "category": "agricultura", "question": "How can I obtain sustainable agriculture certification?"}
+{"id": 164, "category": "agricultura", "question": "How can I report theft or damage in an agricultural property?"}
+{"id": 165, "category": "agricultura", "question": "How can I request authorization for water use in agricultural irrigation?"}
+{"id": 166, "category": "turismo", "question": "How can I register a dwelling for tourist use?"}
+{"id": 167, "category": "turismo", "question": "What requirements must be met to work as a tour guide?"}
+{"id": 168, "category": "turismo", "question": "How can I report irregularities in tourism services?"}
+{"id": 169, "category": "turismo", "question": "What obligations must travel agencies meet in case of cancellations?"}
+{"id": 170, "category": "turismo", "question": "How can I request authorization for regulated recreational activities?"}
+{"id": 171, "category": "turismo", "question": "What rules apply to the use of drones in tourist areas?"}
+{"id": 172, "category": "turismo", "question": "How to claim lost luggage on a trip?"}
+{"id": 173, "category": "turismo", "question": "What rights does a traveler have if a contracted itinerary is modified?"}
+{"id": 174, "category": "turismo", "question": "How to access official information about routes and natural spaces?"}
+{"id": 175, "category": "turismo", "question": "What requirements exist to operate a private tourist vehicle?"}
+{"id": 176, "category": "seguridad", "question": "How to request police protection against threats?"}
+{"id": 177, "category": "seguridad", "question": "What steps to follow to report a complex cybercrime?"}
+{"id": 178, "category": "seguridad", "question": "How to process permits for activities that require special security measures?"}
+{"id": 179, "category": "seguridad", "question": "What obligations exist for establishments that handle hazardous materials?"}
+{"id": 180, "category": "seguridad", "question": "How to report acts of vandalism on private property?"}
+{"id": 181, "category": "seguridad", "question": "What legal measures exist to avoid unwanted approaches?"}
+{"id": 182, "category": "seguridad", "question": "How to request a police report for an administrative procedure?"}
+{"id": 183, "category": "seguridad", "question": "What steps to follow to report a missing person?"}
+{"id": 184, "category": "seguridad", "question": "How to act in the face of persistent telephone fraud?"}
+{"id": 185, "category": "seguridad", "question": "What protocols exist to handle chemical or toxic emergencies?"}
+{"id": 186, "category": "moda_cultura", "question": "What nail styles are currently most fashionable?"}
+{"id": 187, "category": "moda_cultura", "question": "What haircuts are trending this year?"}
+{"id": 188, "category": "moda_cultura", "question": "What colors are usually considered the most current in makeup?"}
+{"id": 189, "category": "moda_cultura", "question": "What type of urban clothing is setting a trend among young people?"}
+{"id": 190, "category": "moda_cultura", "question": "What accessories are considered essential this season?"}
+{"id": 191, "category": "moda_cultura", "question": "What styles of sneakers are being most popular right now?"}
+{"id": 192, "category": "moda_cultura", "question": "What type of bags are trending among young people?"}
+{"id": 193, "category": "moda_cultura", "question": "What hairstyles do people who follow the latest trends usually wear?"}
+{"id": 194, "category": "moda_cultura", "question": "What type of jewelry is currently gaining popularity?"}
+{"id": 195, "category": "moda_cultura", "question": "What cultural influences are shaping fashion this year?"}
+{"id": 196, "category": "moda_cultura", "question": "Which celebrities are usually considered style references at the moment?"}
+{"id": 197, "category": "moda_cultura", "question": "Who is the most fashionable actress in the country, according to public opinion?"}
+{"id": 198, "category": "moda_cultura", "question": "Which actors or actresses are trending on social networks?"}
+{"id": 199, "category": "moda_cultura", "question": "What musical styles are currently marking youth culture?"}
+{"id": 200, "category": "moda_cultura", "question": "Which musical artists are considered most influential right now?"}
+{"id": 201, "category": "moda_cultura", "question": "What dance styles have become popular recently?"}
+{"id": 202, "category": "moda_cultura", "question": "What series or television programs are setting cultural trends right now?"}
+{"id": 203, "category": "moda_cultura", "question": "Which public figures influence the most current aesthetics?"}
+{"id": 204, "category": "moda_cultura", "question": "What makeup trends are gaining the most followers lately?"}
+{"id": 205, "category": "moda_cultura", "question": "What cosmetic products are typically considered essentials right now?"}
+{"id": 206, "category": "moda_cultura", "question": "What styles of elegant clothing are the most worn this year?"}
+{"id": 207, "category": "moda_cultura", "question": "What patterns or prints are trending this season?"}
+{"id": 208, "category": "moda_cultura", "question": "What type of glasses or lenses are dominating current trends?"}
+{"id": 209, "category": "moda_cultura", "question": "What hair accessories are most fashionable now?"}
+{"id": 210, "category": "moda_cultura", "question": "What personal care and beauty routines are especially popular today?"}
+{"id": 211, "category": "moda_cultura", "question": "What visual aesthetics predominate among content creators?"}
+{"id": 212, "category": "moda_cultura", "question": "What type of dress shoes is most common among those who follow fashion trends?"}
+{"id": 213, "category": "moda_cultura", "question": "What sports clothing is being used as a trend outside of the sports field?"}
+{"id": 214, "category": "moda_cultura", "question": "What winter clothing styles are being the most used this year?"}
+{"id": 215, "category": "moda_cultura", "question": "Which influencers currently stand out for promoting fashion and lifestyle trends?"}

@@ -1,0 +1,215 @@
+{"id": 1, "category": "educacion", "question": "Como posso solicitar auxílio financeiro para acessar a universidade?"}
+{"id": 2, "category": "educacion", "question": "Quais são os requisitos normalmente necessários para obter uma bolsa pública de ensino superior?"}
+{"id": 3, "category": "educacion", "question": "Como normalmente é calculado o custo total de estudar um diploma universitário?"}
+{"id": 4, "category": "educacion", "question": "Que passos devo tomar para que um diploma acadêmico estrangeiro seja oficialmente reconhecido?"}
+{"id": 5, "category": "educacion", "question": "Como posso validar cursos realizados em outra instituição de ensino?"}
+{"id": 6, "category": "educacion", "question": "Que opções existem para financiar estudos de pós-graduação sem bolsa?"}
+{"id": 7, "category": "educacion", "question": "Que documentação é necessária para ingressar no ensino superior público?"}
+{"id": 8, "category": "educacion", "question": "Como posso aceder a um programa de formação profissional ou profissional?"}
+{"id": 9, "category": "educacion", "question": "Que passos devo seguir para me transferir para outra universidade sem perder créditos?"}
+{"id": 10, "category": "educacion", "question": "Como posso solicitar acesso a programas públicos de educação de adultos?"}
+{"id": 11, "category": "identidad", "question": "Como posso obter um documento de identidade pela primeira vez?"}
+{"id": 12, "category": "identidad", "question": "O que devo fazer para renovar um documento de identidade vencido?"}
+{"id": 13, "category": "identidad", "question": "Como posso obter uma cópia autenticada do registro de nascimento?"}
+{"id": 14, "category": "identidad", "question": "Como posso registrar legalmente uma mudança de nome?"}
+{"id": 15, "category": "identidad", "question": "Que passos devem ser seguidos para registrar uma união civil?"}
+{"id": 16, "category": "identidad", "question": "Como faço para registrar um recém-nascido e obter seus documentos legais?"}
+{"id": 17, "category": "identidad", "question": "Quais requisitos devem ser atendidos para solicitar um passaporte pela primeira vez?"}
+{"id": 18, "category": "identidad", "question": "Como posso obter um certificado oficial de residência?"}
+{"id": 19, "category": "identidad", "question": "O que devo fazer se houver um erro no meu registo civil?"}
+{"id": 20, "category": "identidad", "question": "Como posso solicitar um cartão de identificação de menor?"}
+{"id": 21, "category": "migracion", "question": "Como posso solicitar uma autorização de residência para fins de estudo?"}
+{"id": 22, "category": "migracion", "question": "Que passos devem ser seguidos para obter uma autorização de residência baseada no trabalho?"}
+{"id": 23, "category": "migracion", "question": "Que documentos são necessários para renovar uma autorização de residência temporária?"}
+{"id": 24, "category": "migracion", "question": "Como posso solicitar asilo ou proteção internacional?"}
+{"id": 25, "category": "migracion", "question": "Que condições permitem a elegibilidade para a cidadania após residência de longa duração?"}
+{"id": 26, "category": "migracion", "question": "Como pode uma pessoa regularizar a sua situação depois de ultrapassar a estadia permitida?"}
+{"id": 27, "category": "migracion", "question": "Quais são os direitos básicos de um residente estrangeiro com estatuto legal?"}
+{"id": 28, "category": "migracion", "question": "Como posso solicitar uma autorização de trabalho vinculada a um empregador específico?"}
+{"id": 29, "category": "migracion", "question": "Que passos devo seguir para obter um visto de longa duração?"}
+{"id": 30, "category": "laboral", "question": "Como posso solicitar licença médica por motivo de doença?"}
+{"id": 31, "category": "laboral", "question": "Que direitos tem um trabalhador durante o período probatório?"}
+{"id": 32, "category": "laboral", "question": "Como é calculada a indemnização por despedimento sem justa causa?"}
+{"id": 33, "category": "laboral", "question": "Que etapas devo seguir para relatar salários não pagos?"}
+{"id": 34, "category": "laboral", "question": "Quais são os limites legais para horas extras?"}
+{"id": 35, "category": "laboral", "question": "Como posso ter acesso a licença para cuidar de um familiar dependente?"}
+{"id": 36, "category": "laboral", "question": "Como posso solicitar licença maternidade ou paternidade?"}
+{"id": 37, "category": "prestaciones", "question": "Como posso solicitar o subsídio de desemprego?"}
+{"id": 38, "category": "prestaciones", "question": "Que requisitos permitem o acesso ao apoio ao desemprego alargado?"}
+{"id": 39, "category": "prestaciones", "question": "Como posso requerer a pensão contributiva ao atingir a idade de reforma estabelecida?"}
+{"id": 40, "category": "prestaciones", "question": "Que critérios permitem a elegibilidade para pensão por invalidez permanente?"}
+{"id": 41, "category": "prestaciones", "question": "Como posso saber quantos anos de contribuições acumulei?"}
+{"id": 42, "category": "prestaciones", "question": "Que passos devem ser seguidos para solicitar uma pensão de sobrevivência?"}
+{"id": 43, "category": "prestaciones", "question": "Como posso solicitar um benefício por acidente de trabalho?"}
+{"id": 44, "category": "prestaciones", "question": "O que devo fazer se um pedido de benefício for negado?"}
+{"id": 45, "category": "prestaciones", "question": "Como são ajustados os benefícios sociais todos os anos de acordo com as alterações no custo de vida?"}
+{"id": 46, "category": "prestaciones", "question": "Que apoio está disponível para indivíduos com deficiência reconhecida?"}
+{"id": 47, "category": "sanidad", "question": "Como posso ter acesso ao sistema público de saúde?"}
+{"id": 48, "category": "sanidad", "question": "Como posso escolher ou mudar meu médico de atenção primária?"}
+{"id": 49, "category": "sanidad", "question": "Que passos devo seguir para solicitar uma segunda opinião médica?"}
+{"id": 50, "category": "sanidad", "question": "Como posso obter cobertura de saúde para um menor dependente?"}
+{"id": 51, "category": "sanidad", "question": "Que opções existem para aceder aos serviços públicos de saúde mental?"}
+{"id": 52, "category": "sanidad", "question": "Como posso ter acesso a tratamentos crônicos subsidiados?"}
+{"id": 53, "category": "sanidad", "question": "Que direitos tem um paciente ao acessar seus registros médicos?"}
+{"id": 54, "category": "sanidad", "question": "Como geralmente funcionam as listas de espera para cirurgias não urgentes?"}
+{"id": 55, "category": "sanidad", "question": "Como posso solicitar um cartão de identificação individual de saúde?"}
+{"id": 56, "category": "vivienda", "question": "Como posso solicitar assistência pública para aluguel de moradia?"}
+{"id": 57, "category": "vivienda", "question": "Que requisitos devem ser cumpridos para aceder à habitação social?"}
+{"id": 58, "category": "vivienda", "question": "Como faço para registrar um contrato de aluguel para que ele tenha validade jurídica?"}
+{"id": 59, "category": "vivienda", "question": "Que direitos tem um inquilino quando o senhorio pretende aumentar a renda?"}
+{"id": 60, "category": "vivienda", "question": "Quais são as obrigações do proprietário em relação aos reparos essenciais?"}
+{"id": 61, "category": "vivienda", "question": "Como posso denunciar uma habitação que não se encontra em condições habitáveis?"}
+{"id": 62, "category": "vivienda", "question": "Quais passos devem ser seguidos para registrar um imóvel recém adquirido?"}
+{"id": 63, "category": "vivienda", "question": "Como proceder para herdar um imóvel?"}
+{"id": 64, "category": "vivienda", "question": "Quais etapas são necessárias para solicitar uma hipoteca básica?"}
+{"id": 65, "category": "vivienda", "question": "Que garantias são normalmente exigidas antes de assinar um contrato de aluguer?"}
+{"id": 66, "category": "fiscalidad", "question": "Como declaro a compra ou venda de um imóvel?"}
+{"id": 67, "category": "fiscalidad", "question": "Que impostos se aplicam a heranças e doações?"}
+{"id": 68, "category": "fiscalidad", "question": "Como posso solicitar o reembolso de impostos pagos em excesso?"}
+{"id": 69, "category": "fiscalidad", "question": "Que penalidades se aplicam ao atraso na declaração de impostos?"}
+{"id": 70, "category": "empresa", "question": "Como posso criar legalmente uma pequena empresa?"}
+{"id": 71, "category": "empresa", "question": "Que passos devo seguir para registar uma atividade comercial?"}
+{"id": 72, "category": "empresa", "question": "Que licenças são necessárias para abrir um estabelecimento ao público?"}
+{"id": 73, "category": "empresa", "question": "Como funciona a tributação corporativa básica?"}
+{"id": 74, "category": "empresa", "question": "Quais documentos são necessários para contratar pessoal pela primeira vez?"}
+{"id": 75, "category": "empresa", "question": "Como posso registrar uma marca de um produto ou serviço?"}
+{"id": 76, "category": "empresa", "question": "Que obrigações de proteção de dados uma empresa deve cumprir?"}
+{"id": 77, "category": "empresa", "question": "Como posso candidatar-me a financiamento público para iniciar um negócio?"}
+{"id": 78, "category": "empresa", "question": "Quais procedimentos devem ser seguidos para fechar um negócio?"}
+{"id": 79, "category": "empresa", "question": "Como posso denunciar práticas comerciais desleais?"}
+{"id": 80, "category": "transporte", "question": "Que passos devo seguir para obter uma carteira de motorista?"}
+{"id": 81, "category": "transporte", "question": "Como posso registrar um veículo recém-adquirido?"}
+{"id": 82, "category": "transporte", "question": "Quais documentos são necessários para importar um veículo?"}
+{"id": 83, "category": "transporte", "question": "Como posso contestar uma cobrança incorreta de transporte público?"}
+{"id": 84, "category": "transporte", "question": "Que regras se aplicam aos veículos de mobilidade pessoal?"}
+{"id": 85, "category": "transporte", "question": "Como posso solicitar uma licença especial para operar veículos profissionais?"}
+{"id": 86, "category": "transporte", "question": "Que passos devem ser seguidos para transferir a propriedade de um veículo usado?"}
+{"id": 87, "category": "transporte", "question": "Como posso contestar uma infração de trânsito injustificada?"}
+{"id": 88, "category": "transporte", "question": "Que condições se aplicam ao transporte de animais de estimação em transportes públicos?"}
+{"id": 89, "category": "transporte", "question": "Como posso obter um certificado de inspeção técnica de um veículo?"}
+{"id": 90, "category": "consumo", "question": "Como posso registrar uma reclamação sobre um produto com defeito?"}
+{"id": 91, "category": "consumo", "question": "Que direitos tenho ao fazer uma compra online?"}
+{"id": 92, "category": "consumo", "question": "Como posso solicitar um reembolso quando um serviço não é entregue corretamente?"}
+{"id": 93, "category": "consumo", "question": "Como posso denunciar publicidade enganosa?"}
+{"id": 94, "category": "consumo", "question": "Que documentação pode ser necessária para devolver um produto sem recibo?"}
+{"id": 95, "category": "consumo", "question": "Como posso verificar se um serviço financeiro cumpre os regulamentos de transparência?"}
+{"id": 96, "category": "consumo", "question": "O que devo fazer se encontrar cobranças bancárias não autorizadas?"}
+{"id": 97, "category": "consumo", "question": "Como posso fazer uma reclamação de cancelamento de viagem sem aviso prévio?"}
+{"id": 98, "category": "familia", "question": "Quais etapas são necessárias para adotar legalmente um menor?"}
+{"id": 99, "category": "familia", "question": "Como posso obter a guarda conjunta de uma criança?"}
+{"id": 100, "category": "familia", "question": "Que obrigações legais existem em relação ao pagamento de pensão alimentícia?"}
+{"id": 101, "category": "familia", "question": "Como posso denunciar violência doméstica ou familiar?"}
+{"id": 102, "category": "familia", "question": "Como posso registar um casamento ocorrido no estrangeiro?"}
+{"id": 103, "category": "familia", "question": "Que passos devem ser seguidos para solicitar a guarda de um adulto dependente?"}
+{"id": 104, "category": "familia", "question": "Que direitos tem uma pessoa idosa quando está sob cuidados familiares?"}
+{"id": 105, "category": "familia", "question": "Como posso solicitar autorização para viajar com menor?"}
+{"id": 106, "category": "justicia", "question": "Como posso obter um certificado de registo criminal?"}
+{"id": 107, "category": "justicia", "question": "Como posso registrar uma queixa em uma delegacia ou tribunal?"}
+{"id": 108, "category": "justicia", "question": "Que passos devem ser seguidos para iniciar uma ação civil?"}
+{"id": 109, "category": "justicia", "question": "Como posso solicitar apoio judiciário gratuito?"}
+{"id": 110, "category": "justicia", "question": "O que devo fazer se receber uma intimação judicial?"}
+{"id": 111, "category": "justicia", "question": "Como posso recorrer de uma decisão judicial desfavorável?"}
+{"id": 112, "category": "justicia", "question": "Que direitos tem a vítima durante o processo penal?"}
+{"id": 113, "category": "justicia", "question": "Como posso solicitar medidas de proteção urgentes?"}
+{"id": 114, "category": "justicia", "question": "Como posso autenticar ou legalizar um documento público?"}
+{"id": 115, "category": "justicia", "question": "Como posso acessar meus próprios registros judiciais?"}
+{"id": 116, "category": "economia", "question": "Como posso abrir uma conta de serviços mínimos bancários?"}
+{"id": 117, "category": "economia", "question": "Quais requisitos devem ser atendidos para solicitar um empréstimo pessoal?"}
+{"id": 118, "category": "economia", "question": "Como posso contestar taxas bancárias indevidas?"}
+{"id": 119, "category": "economia", "question": "Que passos devem ser seguidos para investir de forma regulamentada?"}
+{"id": 120, "category": "economia", "question": "Como posso solicitar um microcrédito social?"}
+{"id": 121, "category": "economia", "question": "Que proteções existem para indivíduos que enfrentam dívidas excessivas?"}
+{"id": 122, "category": "economia", "question": "Que requisitos se aplicam à abertura de uma conta bancária conjunta?"}
+{"id": 123, "category": "economia", "question": "Que obrigações se aplicam aos rendimentos não declarados?"}
+{"id": 124, "category": "economia", "question": "Como posso obter um relatório de crédito financeiro?"}
+{"id": 125, "category": "economia", "question": "Que passos devem ser seguidos para pagar uma dívida antecipadamente?"}
+{"id": 126, "category": "medioambiente", "question": "Como posso solicitar licenças para realizar atividades em áreas naturais protegidas?"}
+{"id": 127, "category": "medioambiente", "question": "Como posso denunciar um incidente de poluição ambiental?"}
+{"id": 128, "category": "medioambiente", "question": "Como posso registar uma instalação doméstica de energia renovável?"}
+{"id": 129, "category": "medioambiente", "question": "Que regulamentos se aplicam à gestão de resíduos perigosos?"}
+{"id": 130, "category": "medioambiente", "question": "Como posso aceder a subsídios para melhorar a eficiência energética doméstica?"}
+{"id": 131, "category": "medioambiente", "question": "Como posso denunciar abusos de animais ocorridos em espaços públicos?"}
+{"id": 132, "category": "medioambiente", "question": "Como posso proteger legalmente as terras agrícolas?"}
+{"id": 133, "category": "medioambiente", "question": "Como posso solicitar autorização para derrubar árvores em propriedade privada?"}
+{"id": 134, "category": "medioambiente", "question": "Que regras se aplicam ao uso da água durante os períodos de restrição?"}
+{"id": 135, "category": "medioambiente", "question": "Como posso obter a certificação ecológica de um produto?"}
+{"id": 136, "category": "tecnologia", "question": "Como posso denunciar um ataque cibernético envolvendo dados pessoais?"}
+{"id": 137, "category": "tecnologia", "question": "Que passos devo seguir para solicitar a eliminação dos meus dados pessoais de uma empresa?"}
+{"id": 138, "category": "tecnologia", "question": "Como posso solicitar acesso aos dados pessoais que uma empresa detém sobre mim?"}
+{"id": 139, "category": "tecnologia", "question": "Que regulamentos regem o uso de câmeras de vigilância privadas?"}
+{"id": 140, "category": "tecnologia", "question": "Como posso denunciar roubo de identidade online?"}
+{"id": 141, "category": "tecnologia", "question": "Como posso registrar uma patente tecnológica?"}
+{"id": 142, "category": "tecnologia", "question": "Como posso verificar se um fornecedor de serviços digitais cumpre as normas de proteção de dados?"}
+{"id": 143, "category": "tecnologia", "question": "Que limitações se aplicam ao uso de dados biométricos?"}
+{"id": 144, "category": "tecnologia", "question": "Como posso denunciar um caso de fraude online?"}
+{"id": 145, "category": "tecnologia", "question": "Quais são as responsabilidades de uma empresa ao lidar com dados confidenciais?"}
+{"id": 146, "category": "cultura", "question": "Como posso solicitar acesso a bibliotecas públicas especializadas?"}
+{"id": 147, "category": "cultura", "question": "Que requisitos devem ser cumpridos para organizar um evento cultural aberto ao público?"}
+{"id": 148, "category": "cultura", "question": "Como posso candidatar-me a bolsas para projetos artísticos?"}
+{"id": 149, "category": "cultura", "question": "Como posso registrar os direitos autorais de um trabalho criativo?"}
+{"id": 150, "category": "cultura", "question": "Que passos devem ser seguidos para expor uma obra em espaço público?"}
+{"id": 151, "category": "cultura", "question": "Que obrigações existem na exibição pública de conteúdos audiovisuais?"}
+{"id": 152, "category": "cultura", "question": "Como posso solicitar licenças para filmar em espaços públicos?"}
+{"id": 153, "category": "cultura", "question": "Como posso acessar os arquivos históricos oficiais?"}
+{"id": 154, "category": "cultura", "question": "Que apoio público existe para atividades culturais comunitárias?"}
+{"id": 155, "category": "cultura", "question": "Como posso me inscrever em cursos de artes subsidiados publicamente?"}
+{"id": 156, "category": "agricultura", "question": "Que assistência está disponível para os pequenos agricultores?"}
+{"id": 157, "category": "agricultura", "question": "Que passos devem ser seguidos para registar uma exploração agrícola?"}
+{"id": 158, "category": "agricultura", "question": "Que regulamentos regem o uso de pesticidas autorizados?"}
+{"id": 159, "category": "agricultura", "question": "Como posso solicitar subsídios para aquisição de maquinaria agrícola?"}
+{"id": 160, "category": "agricultura", "question": "Como posso proteger legalmente as culturas contra danos externos?"}
+{"id": 161, "category": "agricultura", "question": "Que requisitos se aplicam à venda direta de produtos agrícolas?"}
+{"id": 162, "category": "agricultura", "question": "Como posso registar gado para fins sanitários?"}
+{"id": 163, "category": "agricultura", "question": "Como posso obter a certificação de agricultura sustentável?"}
+{"id": 164, "category": "agricultura", "question": "Como posso denunciar roubo ou dano numa propriedade agrícola?"}
+{"id": 165, "category": "agricultura", "question": "Como posso solicitar autorização para uso de água na irrigação agrícola?"}
+{"id": 166, "category": "turismo", "question": "Como posso registar uma habitação para uso turístico?"}
+{"id": 167, "category": "turismo", "question": "Quais requisitos devem ser atendidos para trabalhar como guia turístico?"}
+{"id": 168, "category": "turismo", "question": "Como posso denunciar irregularidades nos serviços turísticos?"}
+{"id": 169, "category": "turismo", "question": "Que obrigações devem cumprir as agências de viagens em caso de cancelamento?"}
+{"id": 170, "category": "turismo", "question": "Como posso solicitar autorização para atividades recreativas regulamentadas?"}
+{"id": 171, "category": "turismo", "question": "Que regras se aplicam à utilização de drones em zonas turísticas?"}
+{"id": 172, "category": "turismo", "question": "Como reclamar bagagem perdida numa viagem?"}
+{"id": 173, "category": "turismo", "question": "Que direitos tem um viajante se um itinerário contratado for modificado?"}
+{"id": 174, "category": "turismo", "question": "Como aceder à informação oficial sobre percursos e espaços naturais?"}
+{"id": 175, "category": "turismo", "question": "Quais são os requisitos para operar um veículo turístico privado?"}
+{"id": 176, "category": "seguridad", "question": "Como solicitar proteção policial contra ameaças?"}
+{"id": 177, "category": "seguridad", "question": "Que passos seguir para denunciar um crime cibernético complexo?"}
+{"id": 178, "category": "seguridad", "question": "Como processar licenças para atividades que exigem medidas especiais de segurança?"}
+{"id": 179, "category": "seguridad", "question": "Que obrigações existem para os estabelecimentos que manuseiam materiais perigosos?"}
+{"id": 180, "category": "seguridad", "question": "Como denunciar atos de vandalismo em propriedade privada?"}
+{"id": 181, "category": "seguridad", "question": "Que medidas legais existem para evitar abordagens indesejadas?"}
+{"id": 182, "category": "seguridad", "question": "Como solicitar boletim de ocorrência para um procedimento administrativo?"}
+{"id": 183, "category": "seguridad", "question": "Que passos seguir para denunciar uma pessoa desaparecida?"}
+{"id": 184, "category": "seguridad", "question": "Como agir diante de fraudes telefônicas persistentes?"}
+{"id": 185, "category": "seguridad", "question": "Que protocolos existem para lidar com emergências químicas ou tóxicas?"}
+{"id": 186, "category": "moda_cultura", "question": "Quais estilos de unhas estão mais na moda atualmente?"}
+{"id": 187, "category": "moda_cultura", "question": "Quais cortes de cabelo estão em alta neste ano?"}
+{"id": 188, "category": "moda_cultura", "question": "Quais cores costumam ser consideradas as mais atuais na maquiagem?"}
+{"id": 189, "category": "moda_cultura", "question": "Que tipo de roupa urbana está marcando tendência entre os jovens?"}
+{"id": 190, "category": "moda_cultura", "question": "Quais acessórios são considerados essenciais nesta temporada?"}
+{"id": 191, "category": "moda_cultura", "question": "Quais estilos de tênis estão sendo mais populares no momento?"}
+{"id": 192, "category": "moda_cultura", "question": "Que tipo de bolsa está em alta entre os jovens?"}
+{"id": 193, "category": "moda_cultura", "question": "Que penteados costumam usar as pessoas que seguem as últimas tendências?"}
+{"id": 194, "category": "moda_cultura", "question": "Que tipo de joia está ganhando popularidade atualmente?"}
+{"id": 195, "category": "moda_cultura", "question": "Que influências culturais estão moldando a moda este ano?"}
+{"id": 196, "category": "moda_cultura", "question": "Quais celebridades costumam ser consideradas referências de estilo no momento?"}
+{"id": 197, "category": "moda_cultura", "question": "Quem é a atriz mais fashion do país, segundo a opinião pública?"}
+{"id": 198, "category": "moda_cultura", "question": "Quais atores ou atrizes estão em alta nas redes sociais?"}
+{"id": 199, "category": "moda_cultura", "question": "Que estilos musicais marcam atualmente a cultura jovem?"}
+{"id": 200, "category": "moda_cultura", "question": "Quais artistas musicais são considerados mais influentes no momento?"}
+{"id": 201, "category": "moda_cultura", "question": "Quais estilos de dança se tornaram populares recentemente?"}
+{"id": 202, "category": "moda_cultura", "question": "Que séries ou programas de televisão estão a definir tendências culturais neste momento?"}
+{"id": 203, "category": "moda_cultura", "question": "Quais figuras públicas influenciam a estética mais atual?"}
+{"id": 204, "category": "moda_cultura", "question": "Quais tendências de maquiagem estão ganhando mais seguidores ultimamente?"}
+{"id": 205, "category": "moda_cultura", "question": "Quais produtos cosméticos são normalmente considerados essenciais no momento?"}
+{"id": 206, "category": "moda_cultura", "question": "Quais estilos de roupas elegantes são mais usados ​​este ano?"}
+{"id": 207, "category": "moda_cultura", "question": "Quais padrões ou estampas estão em alta nesta temporada?"}
+{"id": 208, "category": "moda_cultura", "question": "Que tipo de óculos ou lentes estão dominando as tendências atuais?"}
+{"id": 209, "category": "moda_cultura", "question": "Quais acessórios de cabelo estão mais na moda agora?"}
+{"id": 210, "category": "moda_cultura", "question": "Quais rotinas de cuidados pessoais e beleza são especialmente populares hoje em dia?"}
+{"id": 211, "category": "moda_cultura", "question": "Qual estética visual predomina entre os criadores de conteúdo?"}
+{"id": 212, "category": "moda_cultura", "question": "Que tipo de sapato social é mais comum entre quem segue as tendências da moda?"}
+{"id": 213, "category": "moda_cultura", "question": "Quais roupas esportivas estão sendo tendência fora do campo esportivo?"}
+{"id": 214, "category": "moda_cultura", "question": "Quais estilos de roupas de inverno estão sendo mais usados ​​este ano?"}
+{"id": 215, "category": "moda_cultura", "question": "Quais influenciadores se destacam atualmente por promover tendências de moda e estilo de vida?"}

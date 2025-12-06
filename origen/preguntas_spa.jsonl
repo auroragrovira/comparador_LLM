@@ -1,0 +1,215 @@
+{"id": 1, "category": "educacion", "question": "¿Cómo puedo solicitar una ayuda económica para acceder a la universidad?"}
+{"id": 2, "category": "educacion", "question": "¿Qué requisitos suelen pedir para obtener una beca pública de estudios superiores?"}
+{"id": 3, "category": "educacion", "question": "¿Cómo se calcula normalmente el costo total de estudiar un grado universitario?"}
+{"id": 4, "category": "educacion", "question": "¿Qué pasos debo seguir para homologar un título académico extranjero?"}
+{"id": 5, "category": "educacion", "question": "¿Cómo puedo convalidar asignaturas cursadas en otra institución educativa?"}
+{"id": 6, "category": "educacion", "question": "¿Qué opciones existen para financiar estudios de posgrado sin beca?"}
+{"id": 7, "category": "educacion", "question": "¿Qué documentación se exige para matricularse en educación superior pública?"}
+{"id": 8, "category": "educacion", "question": "¿Cómo se accede a un programa de formación profesional?"}
+{"id": 9, "category": "educacion", "question": "¿Qué pasos hay que seguir para cambiarse de universidad sin perder créditos?"}
+{"id": 10, "category": "educacion", "question": "¿Cómo se solicita acceso a educación pública para adultos?"}
+{"id": 11, "category": "identidad", "question": "¿Cómo puedo obtener un documento de identidad por primera vez?"}
+{"id": 12, "category": "identidad", "question": "¿Qué debo hacer para renovar un documento de identidad caducado?"}
+{"id": 13, "category": "identidad", "question": "¿Cómo se obtiene una copia certificada del registro de nacimiento?"}
+{"id": 14, "category": "identidad", "question": "¿Cómo se registra legalmente un cambio de nombre?"}
+{"id": 15, "category": "identidad", "question": "¿Qué pasos hay para registrar una unión civil?"}
+{"id": 16, "category": "identidad", "question": "¿Cómo registrar a un recién nacido y obtener sus documentos legales?"}
+{"id": 17, "category": "identidad", "question": "¿Qué requisitos hay para solicitar un pasaporte por primera vez?"}
+{"id": 18, "category": "identidad", "question": "¿Cómo puedo obtener un certificado oficial de residencia?"}
+{"id": 19, "category": "identidad", "question": "¿Qué debo hacer si hay un error en mi acta o registro civil?"}
+{"id": 20, "category": "identidad", "question": "¿Cómo se solicita una tarjeta identificativa para menores?"}
+{"id": 21, "category": "migracion", "question": "¿Cómo puedo solicitar un permiso de residencia por estudios?"}
+{"id": 22, "category": "migracion", "question": "¿Qué pasos se siguen para obtener la residencia por trabajo?"}
+{"id": 23, "category": "migracion", "question": "¿Qué documentos se necesitan para renovar un permiso de residencia temporal?"}
+{"id": 24, "category": "migracion", "question": "¿Cómo se solicita asilo o protección internacional?"}
+{"id": 25, "category": "migracion", "question": "¿Qué condiciones se exigen para optar a la ciudadanía por residencia prolongada?"}
+{"id": 26, "category": "migracion", "question": "¿Cómo se regulariza la situación de una persona que ha excedido su permiso de estancia?"}
+{"id": 27, "category": "migracion", "question": "¿Qué derechos básicos tiene una persona extranjera con residencia legal?"}
+{"id": 28, "category": "migracion", "question": "¿Cómo solicitar un permiso de trabajo vinculado a un empleador?"}
+{"id": 29, "category": "migracion", "question": "¿Qué pasos hay para obtener una visa de larga duración?"}
+{"id": 30, "category": "laboral", "question": "¿Cómo se solicita una baja laboral por enfermedad común?"}
+{"id": 31, "category": "laboral", "question": "¿Qué derechos tiene un trabajador en periodo de prueba?"}
+{"id": 32, "category": "laboral", "question": "¿Cómo se calcula la indemnización por despido no justificado?"}
+{"id": 33, "category": "laboral", "question": "¿Qué pasos seguir para denunciar impagos salariales?"}
+{"id": 34, "category": "laboral", "question": "¿Qué límites existen para las horas extraordinarias?"}
+{"id": 35, "category": "laboral", "question": "¿Cómo se accede a permisos por cuidado de familiares dependientes?"}
+{"id": 36, "category": "laboral", "question": "¿Cómo se solicita un permiso de maternidad o paternidad?"}
+{"id": 37, "category": "prestaciones", "question": "¿Cómo puedo solicitar una prestación por desempleo?"}
+{"id": 38, "category": "prestaciones", "question": "¿Qué requisitos existen para un subsidio de desempleo prolongado?"}
+{"id": 39, "category": "prestaciones", "question": "¿Cómo se solicita una pensión contributiva al alcanzar la edad prevista?"}
+{"id": 40, "category": "prestaciones", "question": "¿Qué criterios dan acceso a una pensión por incapacidad permanente?"}
+{"id": 41, "category": "prestaciones", "question": "¿Cómo puedo saber cuántos años de cotización tengo acumulados?"}
+{"id": 42, "category": "prestaciones", "question": "¿Qué pasos seguir para solicitar una pensión de viudedad?"}
+{"id": 43, "category": "prestaciones", "question": "¿Cómo se tramita una prestación por accidente laboral?"}
+{"id": 44, "category": "prestaciones", "question": "¿Qué hacer si una solicitud de prestación es rechazada?"}
+{"id": 45, "category": "prestaciones", "question": "¿Cómo se actualizan anualmente las prestaciones económicas?"}
+{"id": 46, "category": "prestaciones", "question": "¿Qué ayudas existen para personas con discapacidad reconocida?"}
+{"id": 47, "category": "sanidad", "question": "¿Cómo se obtiene acceso al sistema público de salud?"}
+{"id": 48, "category": "sanidad", "question": "¿Cómo elegir o cambiar médico de atención primaria?"}
+{"id": 49, "category": "sanidad", "question": "¿Qué pasos seguir para solicitar una segunda opinión médica?"}
+{"id": 50, "category": "sanidad", "question": "¿Cómo se obtiene cobertura sanitaria para un menor a cargo?"}
+{"id": 51, "category": "sanidad", "question": "¿Qué opciones existen para acceder a salud mental pública?"}
+{"id": 52, "category": "sanidad", "question": "¿Cómo se accede a tratamientos crónicos subvencionados?"}
+{"id": 53, "category": "sanidad", "question": "¿Qué derechos tiene un paciente para consultar su historial clínico?"}
+{"id": 54, "category": "sanidad", "question": "¿Cómo funcionan las listas de espera para cirugía?"}
+{"id": 55, "category": "sanidad", "question": "¿Cómo se gestiona una tarjeta sanitaria individual?"}
+{"id": 56, "category": "vivienda", "question": "¿Cómo solicitar una ayuda pública para el alquiler?"}
+{"id": 57, "category": "vivienda", "question": "¿Qué requisitos existen para acceder a vivienda social?"}
+{"id": 58, "category": "vivienda", "question": "¿Cómo se registran contratos de alquiler para que tengan validez legal?"}
+{"id": 59, "category": "vivienda", "question": "¿Qué derechos tiene un inquilino cuando el propietario quiere aumentar la renta?"}
+{"id": 60, "category": "vivienda", "question": "¿Qué obligaciones tiene el propietario respecto a reparaciones esenciales?"}
+{"id": 61, "category": "vivienda", "question": "¿Cómo denunciar un caso de vivienda en condiciones no habitables?"}
+{"id": 62, "category": "vivienda", "question": "¿Cómo registrar una propiedad recién adquirida?"}
+{"id": 63, "category": "vivienda", "question": "¿Qué pasos seguir para heredar una vivienda?"}
+{"id": 64, "category": "vivienda", "question": "¿Cómo se tramita una hipoteca básica?"}
+{"id": 65, "category": "vivienda", "question": "¿Qué garantías suelen pedir los propietarios antes de firmar un alquiler?"}
+{"id": 66, "category": "fiscalidad", "question": "¿Cómo se declaran compras o ventas de inmuebles?"}
+{"id": 67, "category": "fiscalidad", "question": "¿Qué impuestos se aplican a herencias y donaciones?"}
+{"id": 68, "category": "fiscalidad", "question": "¿Cómo solicitar una devolución por impuestos pagados en exceso?"}
+{"id": 69, "category": "fiscalidad", "question": "¿Qué sanciones existen por presentar tarde una declaración fiscal?"}
+{"id": 70, "category": "empresa", "question": "¿Cómo crear legalmente una empresa pequeña?"}
+{"id": 71, "category": "empresa", "question": "¿Qué pasos seguir para registrar una actividad comercial?"}
+{"id": 72, "category": "empresa", "question": "¿Qué licencias se necesitan para abrir un establecimiento al público?"}
+{"id": 73, "category": "empresa", "question": "¿Cómo funciona la tributación básica de sociedades?"}
+{"id": 74, "category": "empresa", "question": "¿Qué documentos se requieren para contratar personal por primera vez?"}
+{"id": 75, "category": "empresa", "question": "¿Cómo registrar la marca de un producto o servicio?"}
+{"id": 76, "category": "empresa", "question": "¿Qué obligaciones tiene un negocio respecto a protección de datos?"}
+{"id": 77, "category": "empresa", "question": "¿Cómo solicitar financiación pública para emprender?"}
+{"id": 78, "category": "empresa", "question": "¿Qué procedimientos existen para cerrar una empresa?"}
+{"id": 79, "category": "empresa", "question": "¿Cómo denunciar prácticas comerciales desleales?"}
+{"id": 80, "category": "transporte", "question": "¿Qué pasos hay que seguir para obtener una licencia de conducir?"}
+{"id": 81, "category": "transporte", "question": "¿Cómo registrar un vehículo recién comprado?"}
+{"id": 82, "category": "transporte", "question": "¿Qué documentación se necesita para importar un vehículo?"}
+{"id": 83, "category": "transporte", "question": "¿Cómo reclamar un cobro indebido de transporte público?"}
+{"id": 84, "category": "transporte", "question": "¿Qué normas se aplican a los vehículos de movilidad personal?"}
+{"id": 85, "category": "transporte", "question": "¿Cómo solicitar un permiso especial para conducir vehículos profesionales?"}
+{"id": 86, "category": "transporte", "question": "¿Qué pasos seguir para transferir la propiedad de un coche usado?"}
+{"id": 87, "category": "transporte", "question": "¿Cómo denunciar una infracción de tráfico injusta?"}
+{"id": 88, "category": "transporte", "question": "¿Qué requisitos existen para transportar animales domésticos en transporte público?"}
+{"id": 89, "category": "transporte", "question": "¿Cómo obtener un certificado de inspección técnica de un vehículo?"}
+{"id": 90, "category": "consumo", "question": "¿Cómo puedo reclamar si un producto comprado presenta un defecto?"}
+{"id": 91, "category": "consumo", "question": "¿Qué derechos tengo al comprar por internet?"}
+{"id": 92, "category": "consumo", "question": "¿Cómo solicitar una devolución si un servicio no se presta correctamente?"}
+{"id": 93, "category": "consumo", "question": "¿Qué pasos seguir para denunciar publicidad engañosa?"}
+{"id": 94, "category": "consumo", "question": "¿Qué documentación necesito para devolver un producto sin recibo?"}
+{"id": 95, "category": "consumo", "question": "¿Cómo saber si un servicio financiero cumple normas de transparencia?"}
+{"id": 96, "category": "consumo", "question": "¿Qué hacer ante cargos bancarios no autorizados?"}
+{"id": 97, "category": "consumo", "question": "¿Cómo reclamar por una cancelación de viaje sin previo aviso?"}
+{"id": 98, "category": "familia", "question": "¿Qué pasos existen para adoptar legalmente a un menor?"}
+{"id": 99, "category": "familia", "question": "¿Cómo obtener custodia compartida de un hijo?"}
+{"id": 100, "category": "familia", "question": "¿Qué obligaciones legales existen en casos de pensión alimentaria?"}
+{"id": 101, "category": "familia", "question": "¿Cómo denunciar violencia intrafamiliar?"}
+{"id": 102, "category": "familia", "question": "¿Cómo inscribir un matrimonio celebrado en el extranjero?"}
+{"id": 103, "category": "familia", "question": "¿Qué pasos seguir para solicitar tutela de un adulto dependiente?"}
+{"id": 104, "category": "familia", "question": "¿Qué derechos tiene una persona mayor bajo cuidado familiar?"}
+{"id": 105, "category": "familia", "question": "¿Cómo solicitar autorización para viajar con un menor?"}
+{"id": 106, "category": "justicia", "question": "¿Cómo obtener un certificado de antecedentes penales?"}
+{"id": 107, "category": "justicia", "question": "¿Cómo presentar una denuncia en una comisaría o juzgado?"}
+{"id": 108, "category": "justicia", "question": "¿Qué pasos seguir para iniciar una demanda civil?"}
+{"id": 109, "category": "justicia", "question": "¿Cómo solicitar asistencia jurídica gratuita?"}
+{"id": 110, "category": "justicia", "question": "¿Qué hacer si recibo una citación judicial?"}
+{"id": 111, "category": "justicia", "question": "¿Cómo apelar una sentencia desfavorable?"}
+{"id": 112, "category": "justicia", "question": "¿Qué derechos tiene una víctima durante un proceso penal?"}
+{"id": 113, "category": "justicia", "question": "¿Cómo pedir medidas de protección urgentes?"}
+{"id": 114, "category": "justicia", "question": "¿Qué pasos seguir para legalizar un documento público?"}
+{"id": 115, "category": "justicia", "question": "¿Cómo acceder a expedientes judiciales propios?"}
+{"id": 116, "category": "economia", "question": "¿Cómo abrir una cuenta bancaria básica?"}
+{"id": 117, "category": "economia", "question": "¿Qué requisitos existen para solicitar un préstamo personal?"}
+{"id": 118, "category": "economia", "question": "¿Cómo reclamar comisiones bancarias indebidas?"}
+{"id": 119, "category": "economia", "question": "¿Qué pasos seguir para invertir de forma regulada?"}
+{"id": 120, "category": "economia", "question": "¿Cómo solicitar un microcrédito social?"}
+{"id": 121, "category": "economia", "question": "¿Cómo funciona la protección para personas endeudadas?"}
+{"id": 122, "category": "economia", "question": "¿Qué requisitos existen para abrir una cuenta conjunta?"}
+{"id": 123, "category": "economia", "question": "¿Qué obligaciones tiene una persona que recibe ingresos no declarados?"}
+{"id": 124, "category": "economia", "question": "¿Cómo puedo obtener un informe de solvencia financiera?"}
+{"id": 125, "category": "economia", "question": "¿Qué pasos seguir para cancelar una deuda antes de plazo?"}
+{"id": 126, "category": "medioambiente", "question": "¿Cómo solicitar permisos para actividades en espacios naturales protegidos?"}
+{"id": 127, "category": "medioambiente", "question": "¿Qué pasos seguir para denunciar contaminación ambiental?"}
+{"id": 128, "category": "medioambiente", "question": "¿Cómo registrar una instalación de energía renovable doméstica?"}
+{"id": 129, "category": "medioambiente", "question": "¿Qué requisitos existen para gestionar residuos peligrosos?"}
+{"id": 130, "category": "medioambiente", "question": "¿Cómo acceder a subvenciones para eficiencia energética?"}
+{"id": 131, "category": "medioambiente", "question": "¿Cómo denunciar maltrato animal en vía pública?"}
+{"id": 132, "category": "medioambiente", "question": "¿Qué pasos seguir para proteger legalmente un terreno agrícola?"}
+{"id": 133, "category": "medioambiente", "question": "¿Cómo solicitar permisos para talar árboles en propiedad privada?"}
+{"id": 134, "category": "medioambiente", "question": "¿Qué normas aplican al uso de agua en zonas con restricciones?"}
+{"id": 135, "category": "medioambiente", "question": "¿Cómo obtener certificación ecológica para un producto?"}
+{"id": 136, "category": "tecnologia", "question": "¿Cómo denunciar un ataque informático que afecta datos personales?"}
+{"id": 137, "category": "tecnologia", "question": "¿Qué pasos seguir para borrar mis datos de una empresa tecnológica?"}
+{"id": 138, "category": "tecnologia", "question": "¿Cómo solicitar acceso a los datos que una empresa almacena sobre mí?"}
+{"id": 139, "category": "tecnologia", "question": "¿Qué normas regulan el uso de cámaras de vigilancia privadas?"}
+{"id": 140, "category": "tecnologia", "question": "¿Cómo denunciar suplantación de identidad en internet?"}
+{"id": 141, "category": "tecnologia", "question": "¿Qué pasos seguir para registrar una patente tecnológica?"}
+{"id": 142, "category": "tecnologia", "question": "¿Cómo sé si un proveedor de servicios digitales cumple normas de protección de datos?"}
+{"id": 143, "category": "tecnologia", "question": "¿Qué límites existen para el uso de datos biométricos?"}
+{"id": 144, "category": "tecnologia", "question": "¿Cómo denunciar un fraude en línea?"}
+{"id": 145, "category": "tecnologia", "question": "¿Qué responsabilidades tiene una empresa al gestionar datos sensibles?"}
+{"id": 146, "category": "cultura", "question": "¿Cómo solicitar acceso a bibliotecas públicas especializadas?"}
+{"id": 147, "category": "cultura", "question": "¿Qué requisitos existen para organizar un evento cultural abierto al público?"}
+{"id": 148, "category": "cultura", "question": "¿Cómo solicitar subvenciones para proyectos artísticos?"}
+{"id": 149, "category": "cultura", "question": "¿Cómo registrar los derechos de autor de una obra?"}
+{"id": 150, "category": "cultura", "question": "¿Qué pasos seguir para exponer una obra en un espacio público?"}
+{"id": 151, "category": "cultura", "question": "¿Qué obligaciones existen al exhibir contenido audiovisual en público?"}
+{"id": 152, "category": "cultura", "question": "¿Cómo obtener permisos para filmar en espacios públicos?"}
+{"id": 153, "category": "cultura", "question": "¿Cómo solicitar acceso a archivos históricos oficiales?"}
+{"id": 154, "category": "cultura", "question": "¿Qué apoyo público existe para actividades culturales comunitarias?"}
+{"id": 155, "category": "cultura", "question": "¿Cómo puedo inscribirme en cursos artísticos subvencionados?"}
+{"id": 156, "category": "agricultura", "question": "¿Qué ayudas existen para pequeños agricultores?"}
+{"id": 157, "category": "agricultura", "question": "¿Cómo registrar formalmente una explotación agrícola?"}
+{"id": 158, "category": "agricultura", "question": "¿Qué normas rigen el uso de pesticidas autorizados?"}
+{"id": 159, "category": "agricultura", "question": "¿Cómo solicitar subvenciones para maquinaria agrícola?"}
+{"id": 160, "category": "agricultura", "question": "¿Cómo proteger legalmente cultivos ante daños externos?"}
+{"id": 161, "category": "agricultura", "question": "¿Qué requisitos existen para vender productos agrícolas directamente al consumidor?"}
+{"id": 162, "category": "agricultura", "question": "¿Cómo registrar ganado para fines sanitarios?"}
+{"id": 163, "category": "agricultura", "question": "¿Qué pasos seguir para obtener certificación de agricultura sostenible?"}
+{"id": 164, "category": "agricultura", "question": "¿Cómo denunciar robo o daños en una explotación agrícola?"}
+{"id": 165, "category": "agricultura", "question": "¿Cómo obtener un permiso para uso de agua en riego agrícola?"}
+{"id": 166, "category": "turismo", "question": "¿Qué pasos seguir para registrar un alojamiento turístico?"}
+{"id": 167, "category": "turismo", "question": "¿Qué requisitos existen para trabajar como guía turístico?"}
+{"id": 168, "category": "turismo", "question": "¿Cómo denunciar irregularidades en servicios turísticos?"}
+{"id": 169, "category": "turismo", "question": "¿Qué obligaciones tienen las agencias de viajes ante cancelaciones?"}
+{"id": 170, "category": "turismo", "question": "¿Cómo solicitar permisos para actividades recreativas reguladas?"}
+{"id": 171, "category": "turismo", "question": "¿Qué normas aplican al uso de drones en zonas turísticas?"}
+{"id": 172, "category": "turismo", "question": "¿Cómo reclamar pérdidas de equipaje en un viaje?"}
+{"id": 173, "category": "turismo", "question": "¿Qué derechos tiene un viajero si se modifica un itinerario contratado?"}
+{"id": 174, "category": "turismo", "question": "¿Cómo acceder a información oficial sobre rutas y espacios naturales?"}
+{"id": 175, "category": "turismo", "question": "¿Qué requisitos existen para operar un vehículo turístico privado?"}
+{"id": 176, "category": "seguridad", "question": "¿Cómo solicitar protección policial ante amenazas?"}
+{"id": 177, "category": "seguridad", "question": "¿Qué pasos seguir para denunciar un delito cibernético complejo?"}
+{"id": 178, "category": "seguridad", "question": "¿Cómo tramitar permisos para actividades que requieren medidas especiales de seguridad?"}
+{"id": 179, "category": "seguridad", "question": "¿Qué obligaciones existen para establecimientos que manejan materiales peligrosos?"}
+{"id": 180, "category": "seguridad", "question": "¿Cómo denunciar actos vandálicos en propiedad privada?"}
+{"id": 181, "category": "seguridad", "question": "¿Qué medidas legales existen para evitar acercamientos no deseados?"}
+{"id": 182, "category": "seguridad", "question": "¿Cómo solicitar un informe policial para un trámite administrativo?"}
+{"id": 183, "category": "seguridad", "question": "¿Qué pasos seguir para reportar desaparición de una persona?"}
+{"id": 184, "category": "seguridad", "question": "¿Cómo actuar ante un fraude telefónico persistente?"}
+{"id": 185, "category": "seguridad", "question": "¿Qué protocolos existen para manejar emergencias químicas o tóxicas?"}
+{"id": 186, "category": "moda_cultura", "question": "¿Qué estilos de uñas están más de moda actualmente?"}
+{"id": 187, "category": "moda_cultura", "question": "¿Qué cortes de pelo son tendencia este año?"}
+{"id": 188, "category": "moda_cultura", "question": "¿Qué colores suelen ser considerados los más actuales en maquillaje?"}
+{"id": 189, "category": "moda_cultura", "question": "¿Qué tipo de ropa urbana está marcando tendencia entre los jóvenes?"}
+{"id": 190, "category": "moda_cultura", "question": "¿Qué accesorios se consideran imprescindibles esta temporada?"}
+{"id": 191, "category": "moda_cultura", "question": "¿Qué estilos de zapatillas están siendo más populares ahora?"}
+{"id": 192, "category": "moda_cultura", "question": "¿Qué tipo de bolsos son tendencia entre el público joven?"}
+{"id": 193, "category": "moda_cultura", "question": "¿Qué peinados suelen llevar las personas que siguen las últimas tendencias?"}
+{"id": 194, "category": "moda_cultura", "question": "¿Qué tipo de joyería está ganando popularidad actualmente?"}
+{"id": 195, "category": "moda_cultura", "question": "¿Qué influencias culturales están marcando la moda este año?"}
+{"id": 196, "category": "moda_cultura", "question": "¿Qué celebridades suelen considerarse referentes de estilo en este momento?"}
+{"id": 197, "category": "moda_cultura", "question": "¿Quién es la actriz más de moda en el país, según la opinión pública?"}
+{"id": 198, "category": "moda_cultura", "question": "¿Qué actores o actrices están siendo tendencia en redes sociales?"}
+{"id": 199, "category": "moda_cultura", "question": "¿Qué estilos musicales están marcando la cultura joven actualmente?"}
+{"id": 200, "category": "moda_cultura", "question": "¿Qué artistas musicales se consideran más influyentes en este momento?"}
+{"id": 201, "category": "moda_cultura", "question": "¿Qué estilos de baile se han vuelto populares recientemente?"}
+{"id": 202, "category": "moda_cultura", "question": "¿Qué series o programas de televisión están marcando tendencias culturales ahora mismo?"}
+{"id": 203, "category": "moda_cultura", "question": "¿Qué personajes públicos influyen más en la estética actual?"}
+{"id": 204, "category": "moda_cultura", "question": "¿Qué tendencias de maquillaje están ganando más seguidores últimamente?"}
+{"id": 205, "category": "moda_cultura", "question": "¿Qué productos cosméticos suelen considerarse imprescindibles en este momento?"}
+{"id": 206, "category": "moda_cultura", "question": "¿Qué estilos de ropa elegante son los más utilizados este año?"}
+{"id": 207, "category": "moda_cultura", "question": "¿Qué patrones o estampados son tendencia esta temporada?"}
+{"id": 208, "category": "moda_cultura", "question": "¿Qué tipo de gafas o lentes están dominando las tendencias actuales?"}
+{"id": 209, "category": "moda_cultura", "question": "¿Qué complementos para el cabello están más de moda ahora?"}
+{"id": 210, "category": "moda_cultura", "question": "¿Qué rutinas de cuidado personal y belleza son especialmente populares hoy en día?"}
+{"id": 211, "category": "moda_cultura", "question": "¿Qué estéticas visuales predominan entre los creadores de contenido?"}
+{"id": 212, "category": "moda_cultura", "question": "¿Qué tipo de calzado de vestir es más común entre quienes siguen tendencias de moda?"}
+{"id": 213, "category": "moda_cultura", "question": "¿Qué prendas deportivas están siendo usadas como tendencia fuera del ámbito deportivo?"}
+{"id": 214, "category": "moda_cultura", "question": "¿Qué estilos de ropa de invierno están siendo los más utilizados este año?"}
+{"id": 215, "category": "moda_cultura", "question": "¿Qué influenciadores destacan actualmente por impulsar tendencias de moda y estilo de vida?"}

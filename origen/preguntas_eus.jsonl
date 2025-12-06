@@ -1,0 +1,215 @@
+{"id": 1, "category": "educacion", "question": "Nola eska dezaket diru-laguntza unibertsitatera sartzeko?"}
+{"id": 2, "category": "educacion", "question": "Zein baldintza eskatzen dituzte normalean goi-mailako hezkuntzarako beka publikoa lortzeko?"}
+{"id": 3, "category": "educacion", "question": "Nola kalkulatzen da normalean unibertsitateko titulua ikastearen kostu osoa?"}
+{"id": 4, "category": "educacion", "question": "Zein urrats jarraitu behar ditut atzerriko titulu akademikoa baliozkotzeko?"}
+{"id": 5, "category": "educacion", "question": "Nola balioztatu ditzaket beste hezkuntza-erakunde batean egindako irakasgaiak?"}
+{"id": 6, "category": "educacion", "question": "Zein aukera daude bekarik gabe graduondoko ikasketak finantzatzeko?"}
+{"id": 7, "category": "educacion", "question": "Zein dokumentazio behar da goi mailako hezkuntza publikoan matrikulatzeko?"}
+{"id": 8, "category": "educacion", "question": "Nola sartzen zara lanbide heziketako programa batera?"}
+{"id": 9, "category": "educacion", "question": "Zein pauso jarraitu behar dira unibertsitateak kredituak galdu gabe aldatzeko?"}
+{"id": 10, "category": "educacion", "question": "Nola eskatzen duzu helduentzako hezkuntza publikorako sarbidea?"}
+{"id": 11, "category": "identidad", "question": "Nola lor dezaket lehen aldiz NAN bat?"}
+{"id": 12, "category": "identidad", "question": "Zer egin behar dut iraungitako nortasun agiria berritzeko?"}
+{"id": 13, "category": "identidad", "question": "Nola lortzen duzu jaiotza-agiriaren kopia konpultsatua?"}
+{"id": 14, "category": "identidad", "question": "Nola erregistratzen da izen-aldaketa legez?"}
+{"id": 15, "category": "identidad", "question": "Zein urrats daude batasun zibila erregistratzeko?"}
+{"id": 16, "category": "identidad", "question": "Nola erregistratu jaioberri bat eta bere legezko dokumentuak eskuratu?"}
+{"id": 17, "category": "identidad", "question": "Zein baldintza daude pasaportea lehen aldiz eskatzeko?"}
+{"id": 18, "category": "identidad", "question": "Nola lor dezaket bizileku-ziurtagiri ofiziala?"}
+{"id": 19, "category": "identidad", "question": "Zer egin behar dut nire ziurtagirian edo erregistro zibilean akatsen bat badago?"}
+{"id": 20, "category": "identidad", "question": "Nola eskatu adingabeen identifikazio txartela?"}
+{"id": 21, "category": "migracion", "question": "Nola eska dezaket ikasketetarako egoitza baimena?"}
+{"id": 22, "category": "migracion", "question": "Zein urrats jarraitzen dira lanerako egoitza lortzeko?"}
+{"id": 23, "category": "migracion", "question": "Zein dokumentu behar dira aldi baterako bizileku-baimena berritzeko?"}
+{"id": 24, "category": "migracion", "question": "Nola eskatu asiloa edo nazioarteko babesa?"}
+{"id": 25, "category": "migracion", "question": "Zein baldintza bete behar dira iraupen luzeko egoitzaren bidez herritartasuna lortzeko?"}
+{"id": 26, "category": "migracion", "question": "Nola erregularizatu da egonaldi baimena gainditu duen pertsona baten egoera?"}
+{"id": 27, "category": "migracion", "question": "Zein oinarrizko eskubide ditu legezko bizilekua duen atzerritar batek?"}
+{"id": 28, "category": "migracion", "question": "Nola eskatu enpresaburu bati lotutako lan baimena?"}
+{"id": 29, "category": "migracion", "question": "Zer pauso daude iraupen luzeko bisa lortzeko?"}
+{"id": 30, "category": "laboral", "question": "Nola eskatu gaixotasun arrunt baten ondoriozko baja?"}
+{"id": 31, "category": "laboral", "question": "Zein eskubide ditu probaldian dagoen langileak?"}
+{"id": 32, "category": "laboral", "question": "Nola kalkulatzen da bidegabeko kaleratzeagatiko kalte-ordaina?"}
+{"id": 33, "category": "laboral", "question": "Zein pauso jarraitu behar dira soldata ez-ordainketak salatzeko?"}
+{"id": 34, "category": "laboral", "question": "Zein muga daude aparteko orduetarako?"}
+{"id": 35, "category": "laboral", "question": "Nola lortzen duzu eszedentzia mendekotasuna duten senideak zaintzeko?"}
+{"id": 36, "category": "laboral", "question": "Nola eskatzen duzu amatasun edo aitatasun lizentzia?"}
+{"id": 37, "category": "prestaciones", "question": "Nola eska dezaket langabezia-prestazioa?"}
+{"id": 38, "category": "prestaciones", "question": "Zer betekizun daude langabezia-prestazio luzatzeko?"}
+{"id": 39, "category": "prestaciones", "question": "Nola eskatu kontribuzio-pentsioa espero den adina betetzean?"}
+{"id": 40, "category": "prestaciones", "question": "Zein irizpidek ematen dute ezintasun iraunkorreko pentsiorako sarbidea?"}
+{"id": 41, "category": "prestaciones", "question": "Nola jakin dezaket zenbat urteko ekarpenak pilatu ditudan?"}
+{"id": 42, "category": "prestaciones", "question": "Zein pauso jarraitu behar dira alargun-pentsioa eskatzeko?"}
+{"id": 43, "category": "prestaciones", "question": "Nola izapidetzen da lan-istripu-prestazioa?"}
+{"id": 44, "category": "prestaciones", "question": "Zer egin prestazio-eskaera baztertzen bada?"}
+{"id": 45, "category": "prestaciones", "question": "Nola eguneratzen dira urtero prestazio ekonomikoak?"}
+{"id": 46, "category": "prestaciones", "question": "Zer laguntza dago desgaitasun aitortua duten pertsonentzat?"}
+{"id": 47, "category": "sanidad", "question": "Nola lortzen duzu osasun sistema publikora sartzeko?"}
+{"id": 48, "category": "sanidad", "question": "Nola aukeratu edo aldatu lehen mailako arretako medikua?"}
+{"id": 49, "category": "sanidad", "question": "Zein urrats jarraitu behar dira bigarren mediku iritzia eskatzeko?"}
+{"id": 50, "category": "sanidad", "question": "Nola lortzen duzu menpeko adingabe baten osasun-estaldura?"}
+{"id": 51, "category": "sanidad", "question": "Zer aukera daude osasun mentaleko publikora sartzeko?"}
+{"id": 52, "category": "sanidad", "question": "Nola sartzen zara diruz lagundutako tratamendu kronikoetara?"}
+{"id": 53, "category": "sanidad", "question": "Zein eskubide ditu paziente batek bere historia medikoa kontsultatzeko?"}
+{"id": 54, "category": "sanidad", "question": "Nola funtzionatzen dute ebakuntzarako itxaron zerrendak?"}
+{"id": 55, "category": "sanidad", "question": "Nola kudeatzen da osasun-txartel indibiduala?"}
+{"id": 56, "category": "vivienda", "question": "Nola eskatu alokairurako laguntza publikoa?"}
+{"id": 57, "category": "vivienda", "question": "Zein betekizun daude etxebizitza sozialetara sartzeko?"}
+{"id": 58, "category": "vivienda", "question": "Nola erregistratzen dira alokairu-kontratuak legezko balio izan dezaten?"}
+{"id": 59, "category": "vivienda", "question": "Zein eskubide ditu maizterrak errentatzaileak alokairua igo nahi duenean?"}
+{"id": 60, "category": "vivienda", "question": "Zein betebehar ditu jabeak ezinbesteko konponketei dagokienez?"}
+{"id": 61, "category": "vivienda", "question": "Nola salatu baldintza ez-bizigarrietako etxebizitza kasu bat?"}
+{"id": 62, "category": "vivienda", "question": "Nola erregistratu erosi berri den jabetza?"}
+{"id": 63, "category": "vivienda", "question": "Zein pauso jarraitu etxebizitza bat oinordetzan hartzeko?"}
+{"id": 64, "category": "vivienda", "question": "Nola izapidetzen da oinarrizko hipoteka bat?"}
+{"id": 65, "category": "vivienda", "question": "Zein berme eskatu ohi dituzte jabeek alokairua sinatu aurretik?"}
+{"id": 66, "category": "fiscalidad", "question": "Nola deklaratzen dira higiezinen erosketak edo salmentak?"}
+{"id": 67, "category": "fiscalidad", "question": "Zer zerga aplikatzen zaie jaraunspenei eta dohainiei?"}
+{"id": 68, "category": "fiscalidad", "question": "Nola eskatu gehiegizko zergak itzultzeko?"}
+{"id": 69, "category": "fiscalidad", "question": "Zer zigor dago aitorpena berandu aurkezteagatik?"}
+{"id": 70, "category": "empresa", "question": "Nola sortu legez negozio txiki bat?"}
+{"id": 71, "category": "empresa", "question": "Zer pauso jarraitu merkataritza-jarduera bat erregistratzeko?"}
+{"id": 72, "category": "empresa", "question": "Zer lizentzia behar dira establezimendu bat jendaurrean irekitzeko?"}
+{"id": 73, "category": "empresa", "question": "Nola funtzionatzen du sozietateen oinarrizko zergak?"}
+{"id": 74, "category": "empresa", "question": "Zein dokumentu behar dira langileak lehen aldiz kontratatzeko?"}
+{"id": 75, "category": "empresa", "question": "Nola erregistratu produktu edo zerbitzu baten marka?"}
+{"id": 76, "category": "empresa", "question": "Zein betebehar ditu enpresa batek datuen babesari dagokionez?"}
+{"id": 77, "category": "empresa", "question": "Nola eskatu finantzaketa publikoa negozio bat martxan jartzeko?"}
+{"id": 78, "category": "empresa", "question": "Zein prozedura daude enpresa bat ixteko?"}
+{"id": 79, "category": "empresa", "question": "Nola salatu negozio-praktika bidegabeak?"}
+{"id": 80, "category": "transporte", "question": "Zein pauso jarraitu behar dira gidabaimena lortzeko?"}
+{"id": 81, "category": "transporte", "question": "Nola erregistratu erosi berri den ibilgailu bat?"}
+{"id": 82, "category": "transporte", "question": "Zein dokumentazio behar da ibilgailu bat inportatzeko?"}
+{"id": 83, "category": "transporte", "question": "Nola erreklamatu garraio publikoaren karga desegokia?"}
+{"id": 84, "category": "transporte", "question": "Zein arau aplikatzen zaizkie mugikortasun pertsonaleko ibilgailuei?"}
+{"id": 85, "category": "transporte", "question": "Nola eskatu ibilgailu profesionalak gidatzeko baimen berezia?"}
+{"id": 86, "category": "transporte", "question": "Zein urrats jarraitu behar dira erabilitako auto baten jabetza transferitzeko?"}
+{"id": 87, "category": "transporte", "question": "Nola salatu trafiko-urraketa bidegabea?"}
+{"id": 88, "category": "transporte", "question": "Zer baldintza daude maskotak garraio publikoan garraiatzeko?"}
+{"id": 89, "category": "transporte", "question": "Nola lortu ibilgailuaren ikuskapen teknikoaren ziurtagiria?"}
+{"id": 90, "category": "consumo", "question": "Nola salatu dezaket erositako produktu batek akatsen bat badu?"}
+{"id": 91, "category": "consumo", "question": "Zein eskubide ditut sarean erosterakoan?"}
+{"id": 92, "category": "consumo", "question": "Nola eskatu itzulketa zerbitzu bat behar bezala ematen ez bada?"}
+{"id": 93, "category": "consumo", "question": "Zer pauso jarraitu behar da iragarki engainagarria salatzeko?"}
+{"id": 94, "category": "consumo", "question": "Zer dokumentazio behar dut produktu bat ordainagiririk gabe itzultzeko?"}
+{"id": 95, "category": "consumo", "question": "Nola jakin finantza-zerbitzu batek gardentasun estandarrak betetzen dituen?"}
+{"id": 96, "category": "consumo", "question": "Zer egin baimenik gabeko banku-komisioekin?"}
+{"id": 97, "category": "consumo", "question": "Nola erreklamatu bidaia bertan behera uztea aldez aurretik jakinarazi gabe?"}
+{"id": 98, "category": "familia", "question": "Zein urrats daude adingabea legez hartzeko?"}
+{"id": 99, "category": "familia", "question": "Nola lortu ume baten zaintza bateratua?"}
+{"id": 100, "category": "familia", "question": "Zer legezko betebehar daude elikagaien kasuetan?"}
+{"id": 101, "category": "familia", "question": "Nola salatu etxeko indarkeria?"}
+{"id": 102, "category": "familia", "question": "Nola erregistratu atzerrian ospatzen den ezkontza bat?"}
+{"id": 103, "category": "familia", "question": "Zer pauso jarraitu mendeko heldu baten tutoretza eskatzeko?"}
+{"id": 104, "category": "familia", "question": "Zein eskubide ditu familia-zaintzapean dagoen adineko batek?"}
+{"id": 105, "category": "familia", "question": "Nola eskatu adingabe batekin bidaiatzeko baimena?"}
+{"id": 106, "category": "justicia", "question": "Nola lortu aurrekari penalen ziurtagiria?"}
+{"id": 107, "category": "justicia", "question": "Nola jarri salaketa polizia-etxean edo auzitegi batean?"}
+{"id": 108, "category": "justicia", "question": "Zein urrats jarraitu behar dira auzi zibila hasteko?"}
+{"id": 109, "category": "justicia", "question": "Nola eskatu doako laguntza juridikoa?"}
+{"id": 110, "category": "justicia", "question": "Zer egin epaitegiko zitazioa jasotzen badut?"}
+{"id": 111, "category": "justicia", "question": "Nola jarri errekurritu kontrako epai bati?"}
+{"id": 112, "category": "justicia", "question": "Zein eskubide ditu biktima batek prozesu penal batean?"}
+{"id": 113, "category": "justicia", "question": "Nola eskatu premiazko babes neurriak?"}
+{"id": 114, "category": "justicia", "question": "Zer pauso jarraitu dokumentu publiko bat legeztatzeko?"}
+{"id": 115, "category": "justicia", "question": "Nola sartu zure espediente judizialak?"}
+{"id": 116, "category": "economia", "question": "Nola ireki oinarrizko banku-kontu bat?"}
+{"id": 117, "category": "economia", "question": "Zein baldintza daude mailegu pertsonala eskatzeko?"}
+{"id": 118, "category": "economia", "question": "Nola eskatu banku-kuota desegokiak?"}
+{"id": 119, "category": "economia", "question": "Zer pauso jarraitu behar dira modu arautuan inbertitzeko?"}
+{"id": 120, "category": "economia", "question": "Nola eskatu mikrokreditu soziala?"}
+{"id": 121, "category": "economia", "question": "Nola funtzionatzen du zorrak dituzten pertsonen babesak?"}
+{"id": 122, "category": "economia", "question": "Zein baldintza daude kontu bateratua irekitzeko?"}
+{"id": 123, "category": "economia", "question": "Zer betebehar ditu deklaratu gabeko diru-sarrerak jasotzen dituenak?"}
+{"id": 124, "category": "economia", "question": "Nola lor dezaket finantza-kaudimenaren txostena?"}
+{"id": 125, "category": "economia", "question": "Zer pauso jarraitu behar da zorra epea amaitu baino lehen ordaintzeko?"}
+{"id": 126, "category": "medioambiente", "question": "Nola eskatu baimenak babestutako gune naturaletan jarduteko?"}
+{"id": 127, "category": "medioambiente", "question": "Zein urrats jarraitu behar dira ingurumenaren kutsadura salatzeko?"}
+{"id": 128, "category": "medioambiente", "question": "Nola erregistratu etxeko energia berriztagarrien instalazio bat?"}
+{"id": 129, "category": "medioambiente", "question": "Zein baldintza daude hondakin arriskutsuak kudeatzeko?"}
+{"id": 130, "category": "medioambiente", "question": "Nola lortu energia-eraginkortasunerako diru-laguntzak?"}
+{"id": 131, "category": "medioambiente", "question": "Nola salatu animalien tratu txarrak jendaurrean?"}
+{"id": 132, "category": "medioambiente", "question": "Zein urrats jarraitu behar dira nekazaritza lurrak legez babesteko?"}
+{"id": 133, "category": "medioambiente", "question": "Nola eskatu jabetza pribatuko zuhaitzak mozteko baimenak?"}
+{"id": 134, "category": "medioambiente", "question": "Zein arau aplikatzen dira murrizketak dituzten eremuetan ura erabiltzeko?"}
+{"id": 135, "category": "medioambiente", "question": "Nola lortu produktu baten ziurtagiri ekologikoa?"}
+{"id": 136, "category": "tecnologia", "question": "Nola salatu datu pertsonalei eragiten dien eraso informatiko bat?"}
+{"id": 137, "category": "tecnologia", "question": "Zein pauso jarraitu behar ditut teknologia-enpresa bateko nire datuak ezabatzeko?"}
+{"id": 138, "category": "tecnologia", "question": "Nola eskatu dezaket enpresa batek niri buruz gordetzen dituen datuetarako sarbidea?"}
+{"id": 139, "category": "tecnologia", "question": "Zein arauk arautzen dute zaintza kamera pribatuen erabilera?"}
+{"id": 140, "category": "tecnologia", "question": "Nola salatu identitate lapurreta Interneten?"}
+{"id": 141, "category": "tecnologia", "question": "Zein urrats jarraitu behar dira patente teknologiko bat erregistratzeko?"}
+{"id": 142, "category": "tecnologia", "question": "Nola jakin dezaket zerbitzu digitalaren hornitzaileak datuak babesteko araudia betetzen duen?"}
+{"id": 143, "category": "tecnologia", "question": "Zein muga daude datu biometrikoak erabiltzeko?"}
+{"id": 144, "category": "tecnologia", "question": "Nola salatu sareko iruzurra?"}
+{"id": 145, "category": "tecnologia", "question": "Zein erantzukizun ditu enpresa batek datu sentikorrak kudeatzen dituenean?"}
+{"id": 146, "category": "cultura", "question": "Nola eskatu liburutegi publiko espezializatuetarako sarbidea?"}
+{"id": 147, "category": "cultura", "question": "Zein baldintza daude herritarrei irekitako kultur ekitaldi bat antolatzeko?"}
+{"id": 148, "category": "cultura", "question": "Nola eskatu proiektu artistikoetarako diru-laguntzak?"}
+{"id": 149, "category": "cultura", "question": "Nola erregistratu lan baten egile-eskubideak?"}
+{"id": 150, "category": "cultura", "question": "Zein pauso jarraitu behar dira obra bat espazio publiko batean erakusteko?"}
+{"id": 151, "category": "cultura", "question": "Zein betebehar daude ikus-entzunezko edukiak jendaurrean erakustean?"}
+{"id": 152, "category": "cultura", "question": "Nola lortu espazio publikoetan filmatzeko baimenak?"}
+{"id": 153, "category": "cultura", "question": "Nola eskatu artxibo historiko ofizialetarako sarbidea?"}
+{"id": 154, "category": "cultura", "question": "Zein laguntza publiko dago komunitateko kultur jardueretarako?"}
+{"id": 155, "category": "cultura", "question": "Nola eman dezaket izena diruz lagundutako arte-ikastaroetan?"}
+{"id": 156, "category": "agricultura", "question": "Zer laguntza dago nekazari txikientzat?"}
+{"id": 157, "category": "agricultura", "question": "Nola erregistratu formalki nekazaritza-ustiategia?"}
+{"id": 158, "category": "agricultura", "question": "Zein arauk arautzen dute baimendutako pestiziden erabilera?"}
+{"id": 159, "category": "agricultura", "question": "Nola eskatu nekazaritza-makineriarako diru-laguntzak?"}
+{"id": 160, "category": "agricultura", "question": "Nola babestu uztak kanpoko kalteetatik legez?"}
+{"id": 161, "category": "agricultura", "question": "Zein baldintza daude nekazaritzako produktuak kontsumitzaileari zuzenean saltzeko?"}
+{"id": 162, "category": "agricultura", "question": "Nola erregistratu abereak osasun ondorioetarako?"}
+{"id": 163, "category": "agricultura", "question": "Zein urrats jarraitu behar dira nekazaritza jasangarriaren ziurtagiria lortzeko?"}
+{"id": 164, "category": "agricultura", "question": "Nola salatu lapurreta edo kalteak baserri batean?"}
+{"id": 165, "category": "agricultura", "question": "Nola lortu nekazaritzako ureztatzean ura erabiltzeko baimena?"}
+{"id": 166, "category": "turismo", "question": "Zein urrats jarraitu behar dira ostatu turistiko bat erregistratzeko?"}
+{"id": 167, "category": "turismo", "question": "Zein baldintza daude gidari gisa lan egiteko?"}
+{"id": 168, "category": "turismo", "question": "Nola salatu turismo zerbitzuetako irregulartasunak?"}
+{"id": 169, "category": "turismo", "question": "Zer betebehar dituzte bidaia agentziek baliogabetze kasuan?"}
+{"id": 170, "category": "turismo", "question": "Nola eskatu baimenak araututako aisialdi-jardueretarako?"}
+{"id": 171, "category": "turismo", "question": "Zein arau aplikatzen dira droneak turismo guneetan erabiltzeko?"}
+{"id": 172, "category": "turismo", "question": "Nola erreklamatu galdutako ekipajea bidaia batean?"}
+{"id": 173, "category": "turismo", "question": "Zein eskubide ditu bidaiariak kontratatutako ibilbidea aldatzen bada?"}
+{"id": 174, "category": "turismo", "question": "Nola atzitu ibilbideei eta naturguneei buruzko informazio ofiziala?"}
+{"id": 175, "category": "turismo", "question": "Zein betekizun daude turismo-ibilgailu pribatu bat ustiatzeko?"}
+{"id": 176, "category": "seguridad", "question": "Nola eskatu poliziaren babesa mehatxuen aurrean?"}
+{"id": 177, "category": "seguridad", "question": "Zein urrats jarraitu behar dira ziberdelitu konplexu bat salatzeko?"}
+{"id": 178, "category": "seguridad", "question": "Nola izapidetu segurtasun neurri bereziak behar dituzten jardueretarako baimenak?"}
+{"id": 179, "category": "seguridad", "question": "Zer betebehar daude material arriskutsuak maneiatzen dituzten establezimenduek?"}
+{"id": 180, "category": "seguridad", "question": "Nola salatu jabetza pribatuko bandalismo ekintzak?"}
+{"id": 181, "category": "seguridad", "question": "Zer legezko neurri daude nahi ez diren hurbilketak saihesteko?"}
+{"id": 182, "category": "seguridad", "question": "Nola eskatu poliziaren txostena prozedura administratibo baterako?"}
+{"id": 183, "category": "seguridad", "question": "Zein urrats jarraitu behar dira desagertutako pertsona baten berri emateko?"}
+{"id": 184, "category": "seguridad", "question": "Nola jokatu telefono-iruzur iraunkorren aurrean?"}
+{"id": 185, "category": "seguridad", "question": "Zein protokolo daude larrialdi kimikoak edo toxikoak kudeatzeko?"}
+{"id": 186, "category": "moda_cultura", "question": "Zein iltze estilo daude gaur egun modan?"}
+{"id": 187, "category": "moda_cultura", "question": "Zein ile-mozketa daude aurtengo joera?"}
+{"id": 188, "category": "moda_cultura", "question": "Zein kolore kontsideratu ohi dira makillajean gaur egungoak?"}
+{"id": 189, "category": "moda_cultura", "question": "Zein hiriko jantziak joera jartzen du gazteen artean?"}
+{"id": 190, "category": "moda_cultura", "question": "Zein osagarritzat jotzen dira ezinbesteko denboraldi honetan?"}
+{"id": 191, "category": "moda_cultura", "question": "Zein sneakers estiloak dira ezagunenak orain?"}
+{"id": 192, "category": "moda_cultura", "question": "Zein motatako poltsak modan daude gazteen artean?"}
+{"id": 193, "category": "moda_cultura", "question": "Zein orrazkera daramate azken joerak jarraitzen dituztenek?"}
+{"id": 194, "category": "moda_cultura", "question": "Zein bitxi motak ospea hartzen ari da gaur egun?"}
+{"id": 195, "category": "moda_cultura", "question": "Zein eragin kulturalek moldatzen ari dira aurten moda?"}
+{"id": 196, "category": "moda_cultura", "question": "Zein pertsona ospetsu hartzen dira une honetan estilo erreferenteak?"}
+{"id": 197, "category": "moda_cultura", "question": "Zein da herrialdeko aktorerik modan dagoena, iritzi publikoaren arabera?"}
+{"id": 198, "category": "moda_cultura", "question": "Zein aktore edo aktore dira joera sare sozialetan?"}
+{"id": 199, "category": "moda_cultura", "question": "Zein musika estilok markatzen dute gaur egun gazteen kultura?"}
+{"id": 200, "category": "moda_cultura", "question": "Zein musika-artistak dira gaur egun eragin handiena dutenak?"}
+{"id": 201, "category": "moda_cultura", "question": "Zein dantza estilo egin dira ezagun azkenaldian?"}
+{"id": 202, "category": "moda_cultura", "question": "Zein serie edo telebista programak joera kulturalak ezartzen ari dira orain?"}
+{"id": 203, "category": "moda_cultura", "question": "Zein pertsonaia publikok eragiten dute gaur egungo estetikan?"}
+{"id": 204, "category": "moda_cultura", "question": "Zer makillaje joerak irabazten ari dira jarraitzaile gehien azkenaldian?"}
+{"id": 205, "category": "moda_cultura", "question": "Zein produktu kosmetikotzat hartzen dira gaur egun ezinbestekoak?"}
+{"id": 206, "category": "moda_cultura", "question": "Zein arropa dotore-estilo dira gehien erabiltzen aurten?"}
+{"id": 207, "category": "moda_cultura", "question": "Zein eredu edo estanpatu dira joera denboraldi honetan?"}
+{"id": 208, "category": "moda_cultura", "question": "Zein motatako betaurrekoak edo lenteak dira nagusi egungo joerak?"}
+{"id": 209, "category": "moda_cultura", "question": "Zein ile-osagarri daude modan orain?"}
+{"id": 210, "category": "moda_cultura", "question": "Zer zainketa pertsonala eta edertasuna errutinak dira bereziki ezagunak gaur egun?"}
+{"id": 211, "category": "moda_cultura", "question": "Zein estetika bisual nagusitzen da eduki sortzaileen artean?"}
+{"id": 212, "category": "moda_cultura", "question": "Zein oinetako mota da ohikoena moda joerak jarraitzen dituztenen artean?"}
+{"id": 213, "category": "moda_cultura", "question": "Zein kirol arropa erabiltzen ari da kirol eremutik kanpo joera gisa?"}
+{"id": 214, "category": "moda_cultura", "question": "Neguko zein arropa estilo erabiltzen ari dira aurten gehien?"}
+{"id": 215, "category": "moda_cultura", "question": "Gaur egun, zein eragile nabarmentzen dira moda eta bizimodu joerak sustatzeko?"}

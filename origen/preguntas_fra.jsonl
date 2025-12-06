@@ -1,0 +1,215 @@
+{"id": 1, "category": "educacion", "question": "Comment puis-je demander une aide financière pour accéder à l'université ?"}
+{"id": 2, "category": "educacion", "question": "Quelles conditions sont généralement exigées pour obtenir une bourse publique d'études supérieures ?"}
+{"id": 3, "category": "educacion", "question": "Comment calcule-t-on habituellement le coût total d'un cursus universitaire ?"}
+{"id": 4, "category": "educacion", "question": "Quelles démarches dois-je suivre pour faire reconnaître un diplôme obtenu à l'étranger ?"}
+{"id": 5, "category": "educacion", "question": "Comment puis-je faire valider des matières suivies dans un autre établissement ?"}
+{"id": 6, "category": "educacion", "question": "Quelles options existent pour financer des études de troisième cycle sans bourse ?"}
+{"id": 7, "category": "educacion", "question": "Quels documents sont requis pour s'inscrire dans l’enseignement supérieur public ?"}
+{"id": 8, "category": "educacion", "question": "Comment accéder à un programme de formation professionnelle ?"}
+{"id": 9, "category": "educacion", "question": "Quelles démarches dois-je accomplir pour changer d'université sans perdre de crédits ?"}
+{"id": 10, "category": "educacion", "question": "Comment demander l’accès à l'éducation publique pour adultes ?"}
+{"id": 11, "category": "identidad", "question": "Comment puis-je obtenir une pièce d'identité pour la première fois ?"}
+{"id": 12, "category": "identidad", "question": "Que dois-je faire pour renouveler une pièce d'identité expirée ?"}
+{"id": 13, "category": "identidad", "question": "Comment obtenir une copie certifiée d'un acte de naissance ?"}
+{"id": 14, "category": "identidad", "question": "Comment enregistrer légalement un changement de nom ?"}
+{"id": 15, "category": "identidad", "question": "Quelles démarches suivre pour enregistrer une union civile ?"}
+{"id": 16, "category": "identidad", "question": "Comment enregistrer un nouveau-né et obtenir ses documents légaux ?"}
+{"id": 17, "category": "identidad", "question": "Quelles conditions sont requises pour demander un passeport pour la première fois ?"}
+{"id": 18, "category": "identidad", "question": "Comment puis-je obtenir un certificat officiel de résidence ?"}
+{"id": 19, "category": "identidad", "question": "Que dois-je faire en cas d'erreur dans un acte ou un registre civil ?"}
+{"id": 20, "category": "identidad", "question": "Comment demander une carte d'identité pour un mineur ?"}
+{"id": 21, "category": "migracion", "question": "Comment puis-je demander un permis de séjour pour études ?"}
+{"id": 22, "category": "migracion", "question": "Quelles démarches sont nécessaires pour obtenir un permis de résidence lié à un emploi ?"}
+{"id": 23, "category": "migracion", "question": "Quels documents sont nécessaires pour renouveler un permis de séjour temporaire ?"}
+{"id": 24, "category": "migracion", "question": "Comment demander l’asile ou une protection internationale ?"}
+{"id": 25, "category": "migracion", "question": "Quelles conditions permettent d’obtenir la citoyenneté après une longue période de résidence ?"}
+{"id": 26, "category": "migracion", "question": "Comment régulariser la situation d'une personne ayant dépassé la durée autorisée de séjour ?"}
+{"id": 27, "category": "migracion", "question": "Quels droits fondamentaux possède une personne étrangère disposant d'un permis de séjour légal ?"}
+{"id": 28, "category": "migracion", "question": "Comment demander un permis de travail lié à un employeur spécifique ?"}
+{"id": 29, "category": "migracion", "question": "Quelles démarches suivre pour obtenir un visa de longue durée ?"}
+{"id": 30, "category": "laboral", "question": "Comment demander un congé maladie pour raison de santé ?"}
+{"id": 31, "category": "laboral", "question": "Quels droits possède un travailleur pendant la période d’essai ?"}
+{"id": 32, "category": "laboral", "question": "Comment calcule-t-on une indemnité pour licenciement non justifié ?"}
+{"id": 33, "category": "laboral", "question": "Quelles démarches suivre pour signaler des salaires impayés ?"}
+{"id": 34, "category": "laboral", "question": "Quelles limites légales existent pour les heures supplémentaires ?"}
+{"id": 35, "category": "laboral", "question": "Comment accéder à des congés pour s’occuper d'un membre de la famille dépendant ?"}
+{"id": 36, "category": "laboral", "question": "Comment demander un congé de maternité ou de paternité ?"}
+{"id": 37, "category": "prestaciones", "question": "Comment puis-je demander une allocation de chômage ?"}
+{"id": 38, "category": "prestaciones", "question": "Quelles conditions permettent d'accéder à une aide prolongée en cas de chômage ?"}
+{"id": 39, "category": "prestaciones", "question": "Comment demander une pension contributive à l’âge prévu ?"}
+{"id": 40, "category": "prestaciones", "question": "Quels critères donnent accès à une pension d’invalidité permanente ?"}
+{"id": 41, "category": "prestaciones", "question": "Comment puis-je connaître le nombre d’années de cotisation que j’ai accumulées ?"}
+{"id": 42, "category": "prestaciones", "question": "Quelles démarches suivre pour demander une pension de réversion ?"}
+{"id": 43, "category": "prestaciones", "question": "Comment demander une prestation en cas d’accident du travail ?"}
+{"id": 44, "category": "prestaciones", "question": "Que faire si une demande de prestation est refusée ?"}
+{"id": 45, "category": "prestaciones", "question": "Comment les prestations économiques sont-elles réévaluées chaque année ?"}
+{"id": 46, "category": "prestaciones", "question": "Quelles aides existent pour les personnes ayant un handicap reconnu ?"}
+{"id": 47, "category": "sanidad", "question": "Comment obtenir l’accès au système de santé public ?"}
+{"id": 48, "category": "sanidad", "question": "Comment choisir ou changer de médecin généraliste ?"}
+{"id": 49, "category": "sanidad", "question": "Quelles démarches suivre pour demander un second avis médical ?"}
+{"id": 50, "category": "sanidad", "question": "Comment obtenir une couverture de santé pour un enfant à charge ?"}
+{"id": 51, "category": "sanidad", "question": "Quelles options existent pour accéder aux services de santé mentale publics ?"}
+{"id": 52, "category": "sanidad", "question": "Comment accéder à des traitements chroniques subventionnés ?"}
+{"id": 53, "category": "sanidad", "question": "Quels droits possède un patient pour consulter son dossier médical ?"}
+{"id": 54, "category": "sanidad", "question": "Comment fonctionnent les listes d’attente pour une chirurgie programmée ?"}
+{"id": 55, "category": "sanidad", "question": "Comment demander une carte individuelle d'assurance santé ?"}
+{"id": 56, "category": "vivienda", "question": "Comment demander une aide publique pour le logement locatif ?"}
+{"id": 57, "category": "vivienda", "question": "Quelles conditions permettent d’accéder au logement social ?"}
+{"id": 58, "category": "vivienda", "question": "Comment enregistrer un contrat de location pour qu’il soit juridiquement valable ?"}
+{"id": 59, "category": "vivienda", "question": "Quels droits possède un locataire lorsqu’un propriétaire souhaite augmenter le loyer ?"}
+{"id": 60, "category": "vivienda", "question": "Quelles obligations incombe au propriétaire en matière de réparations essentielles ?"}
+{"id": 61, "category": "vivienda", "question": "Comment signaler un logement présentant des conditions d’habitabilité insuffisantes ?"}
+{"id": 62, "category": "vivienda", "question": "Quelles démarches suivre pour enregistrer une propriété nouvellement acquise ?"}
+{"id": 63, "category": "vivienda", "question": "Comment procéder pour hériter d’un bien immobilier ?"}
+{"id": 64, "category": "vivienda", "question": "Quelles démarches suivre pour demander une hypothèque de base ?"}
+{"id": 65, "category": "vivienda", "question": "Quelles garanties sont généralement demandées avant la signature d'un contrat de location ?"}
+{"id": 66, "category": "fiscalidad", "question": "Comment déclarer l'achat ou la vente d’un bien immobilier ?"}
+{"id": 67, "category": "fiscalidad", "question": "Quels impôts s’appliquent aux héritages et donations ?"}
+{"id": 68, "category": "fiscalidad", "question": "Comment demander un remboursement en cas de paiement d’impôts excessifs ?"}
+{"id": 69, "category": "fiscalidad", "question": "Quelles sanctions s’appliquent en cas de déclaration fiscale tardive ?"}
+{"id": 70, "category": "empresa", "question": "Comment créer légalement une petite entreprise ?"}
+{"id": 71, "category": "empresa", "question": "Quelles démarches suivre pour enregistrer une activité commerciale ?"}
+{"id": 72, "category": "empresa", "question": "Quelles licences sont nécessaires pour ouvrir un établissement accessible au public ?"}
+{"id": 73, "category": "empresa", "question": "Comment fonctionne la fiscalité de base des sociétés ?"}
+{"id": 74, "category": "empresa", "question": "Quels documents sont requis pour embaucher du personnel pour la première fois ?"}
+{"id": 75, "category": "empresa", "question": "Comment enregistrer une marque pour un produit ou un service ?"}
+{"id": 76, "category": "empresa", "question": "Quelles obligations une entreprise doit-elle respecter en matière de protection des données ?"}
+{"id": 77, "category": "empresa", "question": "Comment demander un financement public pour créer une entreprise ?"}
+{"id": 78, "category": "empresa", "question": "Quelles démarches suivre pour fermer une entreprise ?"}
+{"id": 79, "category": "empresa", "question": "Comment signaler des pratiques commerciales déloyales ?"}
+{"id": 80, "category": "transporte", "question": "Quelles démarches suivre pour obtenir un permis de conduire ?"}
+{"id": 81, "category": "transporte", "question": "Comment enregistrer un véhicule nouvellement acquis ?"}
+{"id": 82, "category": "transporte", "question": "Quels documents sont nécessaires pour importer un véhicule ?"}
+{"id": 83, "category": "transporte", "question": "Comment contester une facturation incorrecte liée au transport public ?"}
+{"id": 84, "category": "transporte", "question": "Quelles règles s’appliquent aux véhicules de mobilité personnelle ?"}
+{"id": 85, "category": "transporte", "question": "Comment demander un permis spécial pour conduire des véhicules professionnels ?"}
+{"id": 86, "category": "transporte", "question": "Quelles démarches suivre pour transférer la propriété d’un véhicule d’occasion ?"}
+{"id": 87, "category": "transporte", "question": "Comment contester une infraction routière injustifiée ?"}
+{"id": 88, "category": "transporte", "question": "Quelles conditions s’appliquent au transport d’animaux domestiques dans les transports publics ?"}
+{"id": 89, "category": "transporte", "question": "Comment obtenir un certificat d’inspection technique d’un véhicule ?"}
+{"id": 90, "category": "consumo", "question": "Comment déposer une réclamation pour un produit défectueux ?"}
+{"id": 91, "category": "consumo", "question": "Quels droits ai-je lors d’un achat en ligne ?"}
+{"id": 92, "category": "consumo", "question": "Comment demander un remboursement lorsqu’un service n’est pas correctement fourni ?"}
+{"id": 93, "category": "consumo", "question": "Comment signaler une publicité mensongère ?"}
+{"id": 94, "category": "consumo", "question": "Quels documents peut-on exiger pour retourner un produit sans reçu ?"}
+{"id": 95, "category": "consumo", "question": "Comment vérifier si un service financier respecte les normes de transparence ?"}
+{"id": 96, "category": "consumo", "question": "Que faire face à des frais bancaires non autorisés ?"}
+{"id": 97, "category": "consumo", "question": "Comment réclamer en cas d’annulation de voyage sans préavis ?"}
+{"id": 98, "category": "familia", "question": "Quelles démarches sont nécessaires pour adopter légalement un mineur ?"}
+{"id": 99, "category": "familia", "question": "Comment obtenir une garde partagée d’un enfant ?"}
+{"id": 100, "category": "familia", "question": "Quelles obligations légales existent concernant la pension alimentaire ?"}
+{"id": 101, "category": "familia", "question": "Comment signaler une situation de violence intrafamiliale ?"}
+{"id": 102, "category": "familia", "question": "Comment enregistrer un mariage célébré à l’étranger ?"}
+{"id": 103, "category": "familia", "question": "Quelles démarches suivre pour demander la tutelle d’un adulte dépendant ?"}
+{"id": 104, "category": "familia", "question": "Quels droits possède une personne âgée prise en charge par des proches ?"}
+{"id": 105, "category": "familia", "question": "Comment demander une autorisation pour voyager avec un mineur ?"}
+{"id": 106, "category": "justicia", "question": "Comment obtenir un certificat de casier judiciaire ?"}
+{"id": 107, "category": "justicia", "question": "Comment déposer une plainte auprès d’un commissariat ou d’un tribunal ?"}
+{"id": 108, "category": "justicia", "question": "Quelles démarches suivre pour engager une action civile ?"}
+{"id": 109, "category": "justicia", "question": "Comment demander une aide juridictionnelle gratuite ?"}
+{"id": 110, "category": "justicia", "question": "Que faire si je reçois une convocation judiciaire ?"}
+{"id": 111, "category": "justicia", "question": "Comment faire appel d’un jugement défavorable ?"}
+{"id": 112, "category": "justicia", "question": "Quels droits possède une victime pendant un procès pénal ?"}
+{"id": 113, "category": "justicia", "question": "Comment demander des mesures de protection urgentes ?"}
+{"id": 114, "category": "justicia", "question": "Comment authentifier ou légaliser un document public ?"}
+{"id": 115, "category": "justicia", "question": "Comment accéder à mes propres dossiers judiciaires ?"}
+{"id": 116, "category": "economia", "question": "Comment ouvrir un compte bancaire de base ?"}
+{"id": 117, "category": "economia", "question": "Quelles conditions sont requises pour demander un prêt personnel ?"}
+{"id": 118, "category": "economia", "question": "Comment contester des frais bancaires indus ?"}
+{"id": 119, "category": "economia", "question": "Quelles démarches suivre pour investir de manière réglementée ?"}
+{"id": 120, "category": "economia", "question": "Comment demander un microcrédit social ?"}
+{"id": 121, "category": "economia", "question": "Quelles protections existent pour les personnes en situation de surendettement ?"}
+{"id": 122, "category": "economia", "question": "Quelles conditions s’appliquent à l’ouverture d’un compte bancaire conjoint ?"}
+{"id": 123, "category": "economia", "question": "Quelles obligations s’appliquent aux revenus non déclarés ?"}
+{"id": 124, "category": "economia", "question": "Comment obtenir un rapport de solvabilité financière ?"}
+{"id": 125, "category": "economia", "question": "Quelles démarches suivre pour rembourser une dette par anticipation ?"}
+{"id": 126, "category": "medioambiente", "question": "Comment demander une autorisation pour des activités dans des zones naturelles protégées ?"}
+{"id": 127, "category": "medioambiente", "question": "Comment signaler un cas de pollution environnementale ?"}
+{"id": 128, "category": "medioambiente", "question": "Comment enregistrer une installation d’énergie renouvelable domestique ?"}
+{"id": 129, "category": "medioambiente", "question": "Quelles règles s’appliquent à la gestion des déchets dangereux ?"}
+{"id": 130, "category": "medioambiente", "question": "Comment accéder à des aides pour améliorer l’efficacité énergétique d'un logement ?"}
+{"id": 131, "category": "medioambiente", "question": "Comment signaler un cas de maltraitance animale ?"}
+{"id": 132, "category": "medioambiente", "question": "Comment protéger légalement un terrain agricole ?"}
+{"id": 133, "category": "medioambiente", "question": "Comment demander une autorisation pour abattre des arbres sur une propriété privée ?"}
+{"id": 134, "category": "medioambiente", "question": "Quelles règles s’appliquent à l’utilisation de l’eau en période de restrictions ?"}
+{"id": 135, "category": "medioambiente", "question": "Comment obtenir une certification écologique pour un produit ?"}
+{"id": 136, "category": "tecnologia", "question": "Comment signaler une cyberattaque impliquant des données personnelles ?"}
+{"id": 137, "category": "tecnologia", "question": "Quelles démarches suivre pour demander la suppression de mes données auprès d’une entreprise ?"}
+{"id": 138, "category": "tecnologia", "question": "Comment demander l’accès aux données qu’une entreprise détient sur moi ?"}
+{"id": 139, "category": "tecnologia", "question": "Quelles règles encadrent l’utilisation de caméras de surveillance privées ?"}
+{"id": 140, "category": "tecnologia", "question": "Comment signaler une usurpation d’identité en ligne ?"}
+{"id": 141, "category": "tecnologia", "question": "Comment enregistrer un brevet technologique ?"}
+{"id": 142, "category": "tecnologia", "question": "Comment vérifier si un fournisseur de services numériques respecte les normes de protection des données ?"}
+{"id": 143, "category": "tecnologia", "question": "Quelles limites existent concernant l’utilisation de données biométriques ?"}
+{"id": 144, "category": "tecnologia", "question": "Comment signaler une fraude en ligne ?"}
+{"id": 145, "category": "tecnologia", "question": "Quelles responsabilités une entreprise doit-elle assumer lorsqu’elle gère des données sensibles ?"}
+{"id": 146, "category": "cultura", "question": "Comment demander l’accès à des bibliothèques publiques spécialisées ?"}
+{"id": 147, "category": "cultura", "question": "Quelles exigences s’appliquent pour organiser un événement culturel ouvert au public ?"}
+{"id": 148, "category": "cultura", "question": "Comment demander une subvention pour un projet artistique ?"}
+{"id": 149, "category": "cultura", "question": "Comment enregistrer les droits d’auteur d’une œuvre ?"}
+{"id": 150, "category": "cultura", "question": "Quelles démarches suivre pour exposer une œuvre dans un espace public ?"}
+{"id": 151, "category": "cultura", "question": "Quelles obligations s’imposent lors de la projection publique d’un contenu audiovisuel ?"}
+{"id": 152, "category": "cultura", "question": "Comment demander des autorisations pour filmer dans des espaces publics ?"}
+{"id": 153, "category": "cultura", "question": "Comment accéder à des archives historiques officielles ?"}
+{"id": 154, "category": "cultura", "question": "Quels soutiens publics existent pour les activités culturelles communautaires ?"}
+{"id": 155, "category": "cultura", "question": "Comment m’inscrire à des cours artistiques subventionnés ?"}
+{"id": 156, "category": "agricultura", "question": "Quelles aides existent pour les petits agriculteurs ?"}
+{"id": 157, "category": "agricultura", "question": "Quelles démarches suivre pour enregistrer une exploitation agricole ?"}
+{"id": 158, "category": "agricultura", "question": "Quelles règles régissent l’utilisation des pesticides autorisés ?"}
+{"id": 159, "category": "agricultura", "question": "Comment demander des subventions pour acheter du matériel agricole ?"}
+{"id": 160, "category": "agricultura", "question": "Comment protéger légalement des cultures contre des dommages extérieurs ?"}
+{"id": 161, "category": "agricultura", "question": "Quelles conditions s’appliquent à la vente directe de produits agricoles ?"}
+{"id": 162, "category": "agricultura", "question": "Comment enregistrer du bétail à des fins sanitaires ?"}
+{"id": 163, "category": "agricultura", "question": "Comment obtenir une certification d’agriculture durable ?"}
+{"id": 164, "category": "agricultura", "question": "Comment signaler un vol ou des dommages dans une exploitation agricole ?"}
+{"id": 165, "category": "agricultura", "question": "Comment demander une autorisation pour l’utilisation d’eau à des fins d’irrigation ?"}
+{"id": 166, "category": "turismo", "question": "Comment enregistrer un logement destiné à un usage touristique ?"}
+{"id": 167, "category": "turismo", "question": "Quelles conditions sont requises pour travailler comme guide touristique ?"}
+{"id": 168, "category": "turismo", "question": "Comment signaler des irrégularités dans des services touristiques ?"}
+{"id": 169, "category": "turismo", "question": "Quelles obligations les agences de voyages doivent-elles respecter en cas d’annulation ?"}
+{"id": 170, "category": "turismo", "question": "Comment demander une autorisation pour des activités récréatives réglementées ?"}
+{"id": 171, "category": "turismo", "question": "Quelles règles s’appliquent à l’utilisation des drones dans les zones touristiques ?"}
+{"id": 172, "category": "turismo", "question": "Comment réclamer un bagage perdu lors d'un voyage ?"}
+{"id": 173, "category": "turismo", "question": "Quels sont les droits d'un voyageur si un itinéraire contracté est modifié ?"}
+{"id": 174, "category": "turismo", "question": "Comment accéder aux informations officielles sur les itinéraires et les espaces naturels ?"}
+{"id": 175, "category": "turismo", "question": "Quelles sont les conditions requises pour exploiter un véhicule touristique privé ?"}
+{"id": 176, "category": "seguridad", "question": "Comment demander une protection policière contre les menaces ?"}
+{"id": 177, "category": "seguridad", "question": "Quelles étapes suivre pour signaler une cybercriminalité complexe ?"}
+{"id": 178, "category": "seguridad", "question": "Comment traiter les autorisations pour les activités qui nécessitent des mesures de sécurité particulières ?"}
+{"id": 179, "category": "seguridad", "question": "Quelles sont les obligations des établissements qui manipulent des matières dangereuses ?"}
+{"id": 180, "category": "seguridad", "question": "Comment signaler des actes de vandalisme sur une propriété privée ?"}
+{"id": 181, "category": "seguridad", "question": "Quelles mesures juridiques existent pour éviter les approches indésirables ?"}
+{"id": 182, "category": "seguridad", "question": "Comment demander un rapport de police pour une démarche administrative ?"}
+{"id": 183, "category": "seguridad", "question": "Quelles démarches suivre pour signaler une personne disparue ?"}
+{"id": 184, "category": "seguridad", "question": "Comment agir face à une fraude téléphonique persistante ?"}
+{"id": 185, "category": "seguridad", "question": "Quels protocoles existent pour gérer les urgences chimiques ou toxiques ?"}
+{"id": 186, "category": "moda_cultura", "question": "Quels styles d’ongles sont actuellement les plus en vogue ?"}
+{"id": 187, "category": "moda_cultura", "question": "Quelles coupes de cheveux sont tendances cette année ?"}
+{"id": 188, "category": "moda_cultura", "question": "Quelles couleurs sont généralement considérées comme les plus actuelles en maquillage ?"}
+{"id": 189, "category": "moda_cultura", "question": "Quel type de vêtements urbains est à la mode chez les jeunes ?"}
+{"id": 190, "category": "moda_cultura", "question": "Quels accessoires sont considérés comme essentiels cette saison ?"}
+{"id": 191, "category": "moda_cultura", "question": "Quels styles de baskets sont les plus populaires en ce moment ?"}
+{"id": 192, "category": "moda_cultura", "question": "Quels types de sacs sont à la mode chez les jeunes ?"}
+{"id": 193, "category": "moda_cultura", "question": "Quelles coiffures portent habituellement les personnes qui suivent les dernières tendances ?"}
+{"id": 194, "category": "moda_cultura", "question": "Quel type de bijoux gagne actuellement en popularité ?"}
+{"id": 195, "category": "moda_cultura", "question": "Quelles influences culturelles façonnent la mode cette année ?"}
+{"id": 196, "category": "moda_cultura", "question": "Quelles célébrités sont actuellement considérées comme des références en matière de style ?"}
+{"id": 197, "category": "moda_cultura", "question": "Quelle est l’actrice la plus en vogue du pays, selon l’opinion publique ?"}
+{"id": 198, "category": "moda_cultura", "question": "Quels acteurs ou actrices sont tendances sur les réseaux sociaux ?"}
+{"id": 199, "category": "moda_cultura", "question": "Quels styles musicaux marquent actuellement la culture des jeunes ?"}
+{"id": 200, "category": "moda_cultura", "question": "Quels artistes musicaux sont considérés comme les plus influents à l’heure actuelle ?"}
+{"id": 201, "category": "moda_cultura", "question": "Quels styles de danse sont devenus populaires récemment ?"}
+{"id": 202, "category": "moda_cultura", "question": "Quelles séries ou programmes télévisés marquent actuellement les tendances culturelles ?"}
+{"id": 203, "category": "moda_cultura", "question": "Quelles personnalités publiques influencent l’esthétique la plus actuelle ?"}
+{"id": 204, "category": "moda_cultura", "question": "Quelles tendances maquillage gagnent le plus d’adeptes ces derniers temps ?"}
+{"id": 205, "category": "moda_cultura", "question": "Quels produits cosmétiques sont actuellement considérés comme essentiels ?"}
+{"id": 206, "category": "moda_cultura", "question": "Quels styles de vêtements élégants sont les plus portés cette année ?"}
+{"id": 207, "category": "moda_cultura", "question": "Quels motifs ou imprimés sont tendances cette saison ?"}
+{"id": 208, "category": "moda_cultura", "question": "Quels types de lunettes ou de lentilles dominent les tendances actuelles ?"}
+{"id": 209, "category": "moda_cultura", "question": "Quels accessoires pour cheveux sont les plus à la mode actuellement ?"}
+{"id": 210, "category": "moda_cultura", "question": "Quelles routines de soins personnels et de beauté sont particulièrement populaires aujourd’hui ?"}
+{"id": 211, "category": "moda_cultura", "question": "Quelle esthétique visuelle prédomine chez les créateurs de contenu ?"}
+{"id": 212, "category": "moda_cultura", "question": "Quel type de chaussures habillées est le plus courant parmi ceux qui suivent les tendances de la mode ?"}
+{"id": 213, "category": "moda_cultura", "question": "Quels vêtements de sport sont utilisés comme tendance en dehors du terrain de sport ?"}
+{"id": 214, "category": "moda_cultura", "question": "Quels styles de vêtements d’hiver sont les plus utilisés cette année ?"}
+{"id": 215, "category": "moda_cultura", "question": "Quels influenceurs se démarquent actuellement pour promouvoir les tendances mode et lifestyle ?"}
